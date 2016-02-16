@@ -14,8 +14,6 @@ COM_5ePack_PHB - Spells.user | 0%  | No
 COM_5ePack_SCAG - Classes.user | 0%  | No
 COM_5ePack_SCAG - Spells.user | 0%  | No
 
-***
-
  
 	
 **SYSTEM FILES** Do not modify these without speaking to Tim (Shadow).
