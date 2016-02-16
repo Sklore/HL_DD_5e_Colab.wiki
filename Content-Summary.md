@@ -1,24 +1,22 @@
 **FILES**
-COM_5ePack - Helper Things.user
-COM_5ePack - Procedures Validate.user
-COM_5ePack - Procedures.user
-COM_5ePack - Release Notes.user
-COM_5ePack_PHB - Backgrounds.user
-COM_5ePack_PHB - Classes.user
-COM_5ePack_PHB - Deities.user
-COM_5ePack_PHB - Feats.user
-COM_5ePack_PHB - Races.user
-COM_5ePack_PHB - Spells.user
-COM_5ePack_SCAG - Classes.user
-COM_5ePack_SCAG - Spells.user
+File Name | File Status
+----|------
+COM_5ePack - Helper Things.user | 0%
+COM_5ePack - Procedures Validate.user | 0%
+COM_5ePack - Procedures.user | 0%
+COM_5ePack - Release Notes.user | 0%
+COM_5ePack_PHB - Backgrounds.user | 0%
+COM_5ePack_PHB - Classes.user | 0%
+COM_5ePack_PHB - Deities.user | 0%
+COM_5ePack_PHB - Feats.user | 0%
+COM_5ePack_PHB - Races.user | 0%
+COM_5ePack_PHB - Spells.user | 0%
+COM_5ePack_SCAG - Classes.user | 0%
+COM_5ePack_SCAG - Spells.user | 0%
 
 ***
 
-File Name | File Status
-----|------
-foo | foo  
-bar | bar  
-baz | baz  
+ 
 	
 **SYSTEM FILES** Do not modify these without speaking to Tim (Shadow).
 COM_Source_001 - Community Packs.1st
