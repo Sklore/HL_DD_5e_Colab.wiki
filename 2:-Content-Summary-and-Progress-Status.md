@@ -5,15 +5,15 @@ File Name | File Status | Released?| Notes
 COM_5ePack_PHB - Backgrounds.user | 80%  | No | File is complete, still contains descriptions. Needs to be paraphrased. Perhaps descriptions copied from Wikis. 
 COM_5ePack_PHB - Classes.user | 100%  | No | Names left, no descriptions included.
 COM_5ePack_PHB - Deities.user | 100%  | No | Names left, descriptions copied from various Wiki's. 
-COM_5ePack_PHB - Feats.user | 70%  | No | File is incomplete, still contains descriptions. Needs to be paraphrased. Perhaps descriptions copied from Wikis. 
+COM_5ePack_PHB - Feats.user | 85%  | No | 6 feat mechanics outstanding. Names left, no descriptions included, mechanics left. 
 COM_5ePack_PHB - Races.user | 100%  | No | Names left, descriptions paraphrased / removed. 
 COM_5ePack_PHB - Spells.user | 100%  | No | Names left, descriptions paraphrased / removed.
 COM_5ePack_SCAG - Classes.user | 100%  | No | Names left, descriptions paraphrased / removed.
 COM_5ePack_SCAG - Spells.user | 100%  | No | Names left, descriptions paraphrased / removed.
-COM 5ePack - Helper Things.user | 0%  | No| System doco
-COM_5ePack - Procedures Validate.user | 0%  | No | System doco
-COM_5ePack - Procedures.user | 0%  | No | System doco
-COM_5ePack - Release Notes.user | 0%  | No | System doco
+COM 5ePack - Helper Things.user | 100%  | No| System doco
+COM_5ePack - Procedures Validate.user | 100%  | No | System doco
+COM_5ePack - Procedures.user | 100%  | No | System doco
+COM_5ePack - Release Notes.user | 100%  | No | System doco
 	
 **SYSTEM FILES** Do not modify these without speaking to Tim (Shadow).
 
