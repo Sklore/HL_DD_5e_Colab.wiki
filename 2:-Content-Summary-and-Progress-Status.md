@@ -8,8 +8,8 @@ COM_5ePack_PHB - Deities.user | 100%  | No | Names left, descriptions copied fro
 COM_5ePack_PHB - Feats.user | 70%  | No | File is incomplete, still contains descriptions. Needs to be paraphrased. Perhaps descriptions copied from Wikis. 
 COM_5ePack_PHB - Races.user | 80%  | No | File is complete, still contains descriptions. Needs to be paraphrased. Perhaps descriptions copied from Wikis. 
 COM_5ePack_PHB - Spells.user | 100%  | No | Names left, descriptions paraphrased / removed.
-COM_5ePack_SCAG - Classes.user | 0%  | No | Notes
-COM_5ePack_SCAG - Spells.user | 0%  | No | Notes
+COM_5ePack_SCAG - Classes.user | 100%  | No | Names left, descriptions paraphrased / removed.
+COM_5ePack_SCAG - Spells.user | 100%  | No | Names left, descriptions paraphrased / removed.
 COM 5ePack - Helper Things.user | 0%  | No| System doco
 COM_5ePack - Procedures Validate.user | 0%  | No | System doco
 COM_5ePack - Procedures.user | 0%  | No | System doco
