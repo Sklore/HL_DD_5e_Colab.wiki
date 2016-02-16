@@ -14,10 +14,11 @@ COM_5ePack_PHB - Spells.user | 0%
 COM_5ePack_SCAG - Classes.user | 0%
 COM_5ePack_SCAG - Spells.user | 0%
 
-File Name | File Status | cat
+File Name | File Status | Released?
 ----|------|----
-COM_5ePack_PHB - Backgrounds.user | 0%  | foo
-COM 5ePack - Helper Things.user | bar  | bar
+COM 5ePack - Helper Things.user | 0%  | No
+COM_5ePack_PHB - Backgrounds.user | 0%  | No
+
 baz | baz  | baz
 ***
 
