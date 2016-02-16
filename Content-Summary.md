@@ -28,6 +28,7 @@ COM_5ePack - Tags.1st | 0%  | No
 README.md | 0%  | No
 
 **FOLDERS**
+
 _Backup:_ This folder contains a backup of old files. This may include files that reflected different changes that are no longer necessary or files that have changes that may be needed again in the future. 
 
 _Third-Party-Content:_
