@@ -16,13 +16,16 @@ COM_5ePack_SCAG - Classes.user | 0%  | No
 COM_5ePack_SCAG - Spells.user | 0%  | No
 	
 **SYSTEM FILES** Do not modify these without speaking to Tim (Shadow).
-COM_Source_001 - Community Packs.1st
-COM_Source_100 - 5e Pack.1st
-COM_Source_110 - Players Handbook.1st
-COM_Source_110 - Sword Coast Adventures Guide.1st
-COM_5ePack - Tags.1st
-.gitignore
-README.md
+
+File Name | File Status | Released?
+----|------|----
+COM_Source_001 - Community Packs.1st | 0%  | No
+COM_Source_100 - 5e Pack.1st | 0%  | No
+COM_Source_110 - Players Handbook.1st | 0%  | No
+COM_Source_110 - Sword Coast Adventures Guide.1st | 0%  | No
+COM_5ePack - Tags.1st | 0%  | No
+.gitignore | 0%  | No
+README.md | 0%  | No
 
 **FOLDERS**
 _Backup:_ This folder contains a backup of old files. This may include files that reflected different changes that are no longer necessary or files that have changes that may be needed again in the future. 
