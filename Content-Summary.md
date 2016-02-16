@@ -7,7 +7,7 @@ COM_5ePack - Procedures Validate.user | 0%  | No | Notes
 COM_5ePack - Procedures.user | 0%  | No | Notes
 COM_5ePack - Release Notes.user | 0%  | No | Notes
 COM_5ePack_PHB - Backgrounds.user | 0%  | No | Notes
-COM_5ePack_PHB - Classes.user | 0%  | No | Notes
+COM_5ePack_PHB - Classes.user | 100%  | No | Names left, no descriptions included.
 COM_5ePack_PHB - Deities.user | 0%  | No | Notes
 COM_5ePack_PHB - Feats.user | 0%  | No | Notes
 COM_5ePack_PHB - Races.user | 0%  | No | Notes
