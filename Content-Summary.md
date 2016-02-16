@@ -14,6 +14,11 @@ COM_5ePack_PHB - Spells.user | 0%
 COM_5ePack_SCAG - Classes.user | 0%
 COM_5ePack_SCAG - Spells.user | 0%
 
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
 ***
 
  
