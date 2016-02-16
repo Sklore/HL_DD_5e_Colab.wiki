@@ -2,7 +2,7 @@
 
 File Name | File Status | Released?| Notes
 ----|------|----|----
-COM_5ePack_PHB - Backgrounds.user | 80%  | No | File is complete, still contains descriptions. Needs to be paraphrased. Perhaps descriptions copied from Wikis. 
+COM_5ePack_PHB - Backgrounds.user | 100%  | No | File is complete, still contains descriptions. Needs to be paraphrased. Perhaps descriptions copied from Wikis. 
 COM_5ePack_PHB - Classes.user | 100%  | No | Names left, no descriptions included.
 COM_5ePack_PHB - Deities.user | 100%  | No | Names left, descriptions copied from various Wiki's. 
 COM_5ePack_PHB - Feats.user | 85%  | No | 6 feat mechanics outstanding. Names left, no descriptions included, mechanics left. 
