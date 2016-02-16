@@ -11,7 +11,7 @@ COM_5ePack_PHB - Classes.user | 0%  | No | Notes
 COM_5ePack_PHB - Deities.user | 0%  | No | Notes
 COM_5ePack_PHB - Feats.user | 0%  | No | Notes
 COM_5ePack_PHB - Races.user | 0%  | No | Notes
-COM_5ePack_PHB - Spells.user | 0%  | No | Notes
+COM_5ePack_PHB - Spells.user | 100%  | No | Names left, descriptions paraphrased / removed.
 COM_5ePack_SCAG - Classes.user | 0%  | No | Notes
 COM_5ePack_SCAG - Spells.user | 0%  | No | Notes
 	
