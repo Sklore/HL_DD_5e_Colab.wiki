@@ -1,22 +1,10 @@
 **FILES**
-File Name | File Status
---------------------|------
-COM 5ePack - Helper Things.user | 0%
-COM_5ePack - Procedures Validate.user | 0%
-COM_5ePack - Procedures.user | 0%
-COM_5ePack - Release Notes.user | 0%
-COM_5ePack_PHB - Backgrounds.user | 0%
-COM_5ePack_PHB - Classes.user | 0%
-COM_5ePack_PHB - Deities.user | 0%
-COM_5ePack_PHB - Feats.user | 0%
-COM_5ePack_PHB - Races.user | 0%
-COM_5ePack_PHB - Spells.user | 0%
-COM_5ePack_SCAG - Classes.user | 0%
-COM_5ePack_SCAG - Spells.user | 0%
-
 File Name | File Status | Released?
 ----|------|----
 COM 5ePack - Helper Things.user | 0%  | No
+COM_5ePack - Procedures Validate.user | 0%  | No
+COM_5ePack - Procedures.user | 0%  | No
+COM_5ePack - Release Notes.user | 0%  | No
 COM_5ePack_PHB - Backgrounds.user | 0%  | No
 COM_5ePack_PHB - Classes.user | 0%  | No
 COM_5ePack_PHB - Deities.user | 0%  | No
@@ -26,7 +14,6 @@ COM_5ePack_PHB - Spells.user | 0%  | No
 COM_5ePack_SCAG - Classes.user | 0%  | No
 COM_5ePack_SCAG - Spells.user | 0%  | No
 
-baz | baz  | baz
 ***
 
  
