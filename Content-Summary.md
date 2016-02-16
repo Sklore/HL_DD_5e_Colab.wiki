@@ -16,7 +16,7 @@ COM_5ePack_SCAG - Spells.user | 0%
 
 File Name | File Status | cat
 ----|------|----
-COM_5ePack_PHB - Backgrounds.user | foo  | foo
+COM_5ePack_PHB - Backgrounds.user | 0%  | foo
 COM 5ePack - Helper Things.user | bar  | bar
 baz | baz  | baz
 ***
