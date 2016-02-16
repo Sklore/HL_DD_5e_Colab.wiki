@@ -14,11 +14,11 @@ COM_5ePack_SCAG - Spells.user
 
 ***
 
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+File Name | File Status
+----|------
+foo | foo  
+bar | bar  
+baz | baz  
 	
 **SYSTEM FILES** Do not modify these without speaking to Tim (Shadow).
 COM_Source_001 - Community Packs.1st
