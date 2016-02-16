@@ -33,3 +33,6 @@ _Backup:_ This folder contains a backup of old files. This may include files tha
 
 _Third-Party-Content:_
 This folder contains user files that have been created for third party content. We currently have no plan to release these however anyone who has started this can upload their files to here for consideration in official releases. 
+File Name | File Status | Released?| Notes
+----|------|----|----
+COM_5ePack_MH5e - All.user | 60%  | No | Races entered (no working mechanics), 1 background entered.  
