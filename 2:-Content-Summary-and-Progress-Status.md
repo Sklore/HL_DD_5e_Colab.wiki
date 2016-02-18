@@ -11,6 +11,7 @@ COM_5ePack_PHB - Spells.user | 100%  | No | Names left, descriptions paraphrased
 COM_5ePack_SCAG - Classes.user | 100%  | No | Names left, descriptions paraphrased / removed.
 COM_5ePack_SCAG - Spells.user | 100%  | No | Names left, descriptions paraphrased / removed.
 COM_5ePack_HOTDQ - All.user | 50%  | No | This file currently contains content directly from the source book. All things added. No scripting completed yet. 
+COM_5ePack_TNRCToS - Spells.user | 1%  | No | File created and started loading spells in. Starting with A. 
 COM 5ePack - Helper Things.user | 100%  | No| System doco
 COM_5ePack - Procedures Validate.user | 100%  | No | System doco
 COM_5ePack - Procedures.user | 100%  | No | System doco
