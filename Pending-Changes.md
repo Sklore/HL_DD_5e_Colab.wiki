@@ -1,6 +1,7 @@
 The following changes have been committed to the master branch for addition in the next release:
 
-V1.1
+### V1.1
+
 **NEW RELEASES**
 The Book of Lost Spells 5e - 706 new spells
 The (Not Really) Complete Tome of Spells - 470 new spells (A-C currently assigned to classes)
