@@ -17,12 +17,9 @@ BACKGROUNDS(SCAG) - 13 new backgrounds added
 * BACKGROUNDS(Tool Proficiency Display Issue) - Tool proficiency's that are hard coded will not be visible to the player. This is a temp work-around as this is not currently displayed by default. 
 * BACKGROUND(Charlatan) - Missing tool proficiency added
 * BACKGROUND(Spy) - Equipment added, tools corrected, proficiency corrected
-* BACKGROUND(Naming Conventions) - Some naming conventions were incorrect and had to be fixed. This will impact the following:
-* bBMilitiaA updated to b5CMilitia
-* btSdIndepe updated to bt5CSdInde
-* btBDefuse updated to bt5CDefus
+* BACKGROUND(Naming Conventions) - Some naming conventions were incorrect and had to be fixed. This will impact the following: bBMilitiaA updated to b5CMilitia | btSdIndepe updated to bt5CSdInde | btBDefuse updated to bt5CDefus
 * CLASS(Naming Conventions) - Some naming conventions were incorrect and had to be fixed. This will impact the following:
-* cClrTempes updated to c5CClrTemp
+cClrTempes updated to c5CClrTemp
 
 ### V1.0 released 21/02/2015
 Core pack released
