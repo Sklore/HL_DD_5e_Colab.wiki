@@ -2,6 +2,9 @@ The following changes have been committed to the master branch for addition in t
 
 ### V1.1 Pending Release
 
+**IMPORTANT**
+Due to the necessary change of some 'Thing' names, characters build with the options that have changed will cause an error need to be re-configured. 
+
 **NEW RELEASES**
 * The Book of Lost Spells 5e - 706 new spells
 * The (Not Really) Complete Tome of Spells - 470 new spells (A-C currently assigned to classes)
