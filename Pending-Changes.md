@@ -1,6 +1,6 @@
 The following changes have been committed to the master branch for addition in the next release:
 
-### V1.1
+### V1.1 Pending Release
 
 **NEW RELEASES**
 * The Book of Lost Spells 5e - 706 new spells
@@ -24,5 +24,5 @@ BACKGROUNDS(SCAG) - 13 new backgrounds added
 * CLASS(Naming Conventions) - Some naming conventions were incorrect and had to be fixed. This will impact the following:
 * cClrTempes updated to c5CClrTemp
 
-V1.0 released 21/02/2015
+### V1.0 released 21/02/2015
 Core pack released
