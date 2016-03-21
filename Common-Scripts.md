@@ -3,12 +3,12 @@ Collecting useful Scripts
 **Attribute is greater or equal to:**
 Expr-reqs
 Requires minimum 13 Dexterity. 
-#attrvalue[aSTR] >= X
-#attrvalue[aDEX] >= X
-#attrvalue[aCON] >= X
-#attrvalue[aINT] >= X
-#attrvalue[aWIS] >= X
-#attrvalue[aCHA] >= X
+* #attrvalue[aSTR] >= X
+* #attrvalue[aDEX] >= X
+* #attrvalue[aCON] >= X
+* #attrvalue[aINT] >= X
+* #attrvalue[aWIS] >= X
+* #attrvalue[aCHA] >= X
 
 **Can cast spell?**
 Pre-req
