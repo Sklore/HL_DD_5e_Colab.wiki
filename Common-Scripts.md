@@ -21,8 +21,10 @@ Expr-reqs > Requires minimum 13 Dexterity.
 * tagis[ArmProfGrp.ArmorLight] <> 0
 * tagis[ArmProfGrp.ArmorMed] <> 0
 * tagis[ArmProfGrp.ArmorHeavy] <> 0
+* Shields?
 
 **Proficient with skill?**
-* #hasfeat[fSkillFoc] <> 0 - NOPE
+* ?
 
 **Proficient with tool?**
+* ?
