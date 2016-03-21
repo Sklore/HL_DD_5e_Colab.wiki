@@ -31,3 +31,13 @@ Does this allow checking of spell levels?
 
 **Proficient with tool?**
 * ?
+
+**Add a text to all melee weapon**
+
+postlevels 10000
+
+    ~ If we're disabled, do nothing
+    doneif (tagis[Helper.Disable] <> 0)
+    foreach pick in hero from BaseWep where "wCategory.Melee"
+       #extradamage[eachpick, " damage plus 10 (3d6) poison", field[thingname].text]
+    nexteach	
