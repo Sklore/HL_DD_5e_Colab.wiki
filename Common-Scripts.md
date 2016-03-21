@@ -20,6 +20,7 @@ Expr-reqs > Requires minimum 13 Dexterity.
 Does this allow checking of spell levels?
 
 **Proficient with armor?** Expr-reqs
+* Requires proficiency with Medium Armor. 
 * tagis[ArmProfGrp.ArmorLight] <> 0
 * tagis[ArmProfGrp.ArmorMed] <> 0
 * tagis[ArmProfGrp.ArmorHeavy] <> 0
