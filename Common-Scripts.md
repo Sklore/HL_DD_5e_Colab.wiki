@@ -17,6 +17,8 @@ Expr-reqs > Requires minimum 13 Dexterity.
 * Call 5CHasSpell
 * @valid = HasSpells
 
+Does this allow checking of spell levels?
+
 **Proficient with armor?** Expr-reqs
 * tagis[ArmProfGrp.ArmorLight] <> 0
 * tagis[ArmProfGrp.ArmorMed] <> 0
