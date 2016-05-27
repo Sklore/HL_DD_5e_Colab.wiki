@@ -62,3 +62,13 @@ ___________________________________________________________
 Unique ID             Display Name
 "5eBOLSCP"		"5e The Book of Lost Spells"
 ***********************************************************
+Homebrew - Alchemist (Non-Magical) (5E)
+___________________________________________________________
+Unique ID             Display Name
+"5eHBAchCP"		"5e Homebrew - Alchemist Class (Non-Magical)"
+***********************************************************
+Homebrew - Alchemist (5E)
+___________________________________________________________
+Unique ID             Display Name
+"5eHBAlcCP"		"5e Homebrew - Alchemist Class"
+***********************************************************
