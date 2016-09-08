@@ -9,12 +9,12 @@ Ability Scores are scored in the following variables:
 
 To increase an ability use the following:
 
-#attrvalue[aSTR] >= X
-#attrvalue[aDEX] >= X
-#attrvalue[aCON] >= X
-#attrvalue[aINT] >= X
-#attrvalue[aWIS] >= X
-#attrvalue[aCHA] >= X
+- #attrvalue[aSTR] >= X
+- #attrvalue[aDEX] >= X
+- #attrvalue[aCON] >= X
+- #attrvalue[aINT] >= X
+- #attrvalue[aWIS] >= X
+- #attrvalue[aCHA] >= X
 
 To Decrease an ability use the following:
 
