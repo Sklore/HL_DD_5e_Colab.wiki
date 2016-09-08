@@ -4,14 +4,14 @@ General > Damage Types > New (Copy)
 
 This will list all of the damage types. 
 
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+-perform hero.assign[DamageImm.dtDisease]
+
 
