@@ -37,13 +37,13 @@ This idea of “where the script is” when it carries out an action is called t
 
 For example, in an eval script, if we wanted to access the value of the “abilActive” field on the current pick, we can do this:
 
-    >field[abilActive].value
+    field[abilActive].value
   
 Only one transition was necessary, from the field to its value.
 
 To access the proficiency bonus, we must first establish a context of the hero, and then transition to the ProfBonus child pick on that hero, then to the “tProfBonus” field on that pick, and finally to the value of that field, like so:
 
-    >hero.childfound[ProfBonus].field[tProfBonus].value
+    hero.childfound[ProfBonus].field[tProfBonus].value
   
 For more information on contexts, check out our Authoring Kit Wiki. 
 - http://hlkitwiki.wolflair.com/index.php5?title=Context_Transitions
