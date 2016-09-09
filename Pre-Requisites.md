@@ -13,6 +13,7 @@ To check is the character is proficient with armor:
 - tagis[ArmProfGrp.ArmorLight] <> 0
 - tagis[ArmProfGrp.ArmorMed] <> 0
 - tagis[ArmProfGrp.ArmorHeavy] <> 0
+- tagis[ArmProfGrp.Shields] <> 0
 
 To check if the character is proficient with weapons:
 
