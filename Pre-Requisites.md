@@ -17,6 +17,14 @@ To check is the character is proficient with armor:
 
 To check if the character is proficient with weapons:
 
+To check if the player is proficient with a skill:
+
+- hero.tagis[ProfSkill.?] <> 0 (where ? is the unique id of the skill)
+
+To check if the player is proficient with a tool:
+
+- hero.tagis[ProfTool.?] <> 0 (where ? is the unique id of the tool)
+
 To check if the character has at least one spell:
 
 Pre-reqs
