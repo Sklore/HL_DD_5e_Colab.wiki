@@ -24,3 +24,7 @@ hero.child[ArmorClass].field[BonMorale].value = maximum(hero.child[ArmorClass].f
 hero.child[ArmorClass].field[tACDodge].value = hero.child[ArmorClass].field[tACDodge].value + 5
 
 ]]></eval>
+
+## How to add bonus to AC
+
+hero.childfound[ArmorClass].field[Bonus].value += X
