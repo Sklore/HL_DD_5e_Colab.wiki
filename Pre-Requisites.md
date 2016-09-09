@@ -16,10 +16,10 @@ To check if an ability is greater than or equal to X add an Expr-Reqs with the f
 To check is the character is proficient with armor:
 
 - Expr-reqs
-- tagis[ArmProfGrp.ArmorLight] <> 0
-- tagis[ArmProfGrp.ArmorMed] <> 0
-- tagis[ArmProfGrp.ArmorHeavy] <> 0
-- tagis[ArmProfGrp.Shields] <> 0
+- hero.tagis[ArmProfGrp.ArmorLight] <> 0
+- hero.tagis[ArmProfGrp.ArmorMed] <> 0
+- hero.tagis[ArmProfGrp.ArmorHeavy] <> 0
+- hero.tagis[ArmProfGrp.Shields] <> 0
 
 To check if the character is proficient with weapons:
 
