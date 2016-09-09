@@ -6,3 +6,9 @@ To check if an ability is greater than or equal to X add an Expr-Reqs with the f
 - #attrvalue[aINT] >= X
 - #attrvalue[aWIS] >= X
 - #attrvalue[aCHA] >= X
+
+To check is the character is proficient with armor:
+
+- tagis[ArmProfGrp.ArmorMed] <> 0
+- tagis[ArmProfGrp.ArmorMed] <> 0
+- tagis[ArmProfGrp.ArmorMed] <> 0
