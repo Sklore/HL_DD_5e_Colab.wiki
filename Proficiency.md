@@ -8,3 +8,7 @@ To grant proficiency to an armor group:
 To grant proficiency is a saving throw:
 
 - perform hero.pushtags[ProfSave.?]
+
+To grant proficiency is a weapon:
+
+- perform hero.pushtags[WepProf.?]
