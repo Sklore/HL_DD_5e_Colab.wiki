@@ -15,3 +15,12 @@ To check is the character is proficient with armor:
 - tagis[ArmProfGrp.ArmorHeavy] <> 0
 
 To check if the character is proficient with weapons:
+
+To check if the character has at least one spell:
+
+Pre-reqs
+        ~ Test that the character has at least one spell
+        ~ or spell-like ability. &
+        var HasSpells as number
+        Call 5CHasSpell
+        @valid = HasSpells
