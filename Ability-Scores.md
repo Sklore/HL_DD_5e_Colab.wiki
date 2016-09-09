@@ -18,3 +18,12 @@ Ability Scores are scored in the following variables:
 - hero.child[aINT].field[aStartMod].value += 1
 - hero.child[aWIS].field[aStartMod].value += 1
 - hero.child[aCHA].field[aStartMod].value += 1
+
+It can also be done this way:
+
+- #skillbonus[aSTR] += 1
+- #skillbonus[aDEX] += 1
+- #skillbonus[aCOB] += 1
+- #skillbonus[aINT] += 1
+- #skillbonus[aWIS] += 1
+- #skillbonus[aCHA] += 1
