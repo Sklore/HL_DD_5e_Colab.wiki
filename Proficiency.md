@@ -12,3 +12,7 @@ To grant proficiency is a saving throw:
 To grant proficiency is a weapon:
 
 - perform hero.pushtags[WepProf.?]
+
+To grant proficiency with a skill:
+
+- perform hero.assign[ProfSkill.skSleight]
