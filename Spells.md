@@ -16,11 +16,19 @@ Helper RaceSpell
 Helper RitualSpel
 
 **Spell Tags - Usage Types**
+
 Usage AtWill
+
 Usage Day
+
 Usage LongRest
+
 Usage ShortRest
+
 Usage Charges
+
 Usage Constant
+
 Usage Active
+
 Usage Hour
