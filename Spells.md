@@ -4,10 +4,15 @@ Make the spells tab appear:
 
 **Spell Tags - Type of Spell**
 Helper SpellLike
+
 Helper Memorized
+
 Helper NeedAttune
+
 Helper EquipAvail
+
 Helper RaceSpell
+
 Helper RitualSpel
 
 **Spell Tags - Usage Types**
