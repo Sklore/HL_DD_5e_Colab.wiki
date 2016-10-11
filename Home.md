@@ -13,6 +13,7 @@ Before starting any work on the Hero Labs 5e Community Pack, please ensure you h
 - [[Naming Conventions]]
 - [[File Setup]]
 - [[Adding New Options to Hero Settings Window]]
+- [[How to upload your changes to GitHub]]
 
 Below is some information that will be useful. The majority of this information can be obtained from the Hero Labs help files. 
 
