@@ -30,3 +30,6 @@ Below is a 2 sample Chart, this changes the font to a standard width font just f
       against a  randomly determined  creature within  its 
       reach.{back FFFFFF}
 7-8   The creature can act and move normally.{back 010101}{revert}
+
+Once viewed with Hero Labs description all the fonts should line up correctly, space padding is important in the above samples.
+
