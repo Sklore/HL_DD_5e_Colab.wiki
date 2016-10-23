@@ -6,8 +6,9 @@ Descriptive text can be formatted within Hero Labs. Simply wrap the text in the 
 
 {b}...enter text here{/b} - **BOLD**
 
-### 5e Community Pack Formatting Standards
+## 5e Community Pack Formatting Standards
 
+### Spells
 {b}{i}At Higher Levels.{/i}{/b} - Formatting for inline text on spells.
 
 (Possibly a place holder section for teams to collaborate on: standard formatting in HL for the community pack so that everything has a consistent look a feel as in the "At Higher Levels." example above)
