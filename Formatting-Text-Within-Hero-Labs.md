@@ -35,7 +35,7 @@ Below is a 2 sample Chart, this changes the font to a standard width font just f
 `7-8   The creature can act and move normally.{back 010101}{revert}`
 ```
 
-
+```
 {font Courier New}
 {b} d8   Behavior{/b}{back FFFFFF}
 1-3   The creature doesn’t move or take actions this turn.{back 010101}
@@ -43,5 +43,5 @@ Below is a 2 sample Chart, this changes the font to a standard width font just f
       against a  randomly determined  creature within  its 
       reach.{back FFFFFF}
 7-8   The creature can act and move normally.{back 010101}{revert}
-
+```
 Once viewed with Hero Labs description all the fonts should line up correctly, space padding is important in the above samples.
