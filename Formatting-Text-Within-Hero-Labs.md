@@ -6,8 +6,9 @@ Descriptive text can be formatted within Hero Labs. Simply wrap the text in the 
 
 {b}...enter text here{/b} - **BOLD**
 
+{b}{i}At Higher Levels.{/i}{/b} good for inline text on spells so that they all look consistent. 
 
-Below is a 2 sample Chart, this changes the font to a standard width font just for this table so that the text is arrange properly.  Each item is highlighted in different shades of gray to may it easier to read.
+Below is are two sample Charts, this changes the font to a standard width font just for this table so that the text is arrange properly.  Each item is highlighted in different shades of gray to make it easier to read.
 
 ```
 {font Courier New}
@@ -35,4 +36,6 @@ Below is a 2 sample Chart, this changes the font to a standard width font just f
 7-8   The creature can act and move normally.{back 010101}{revert}
 ```
 
-Once viewed with Hero Labs description all the fonts should line up correctly, space padding is important in the above samples.
+Once viewed with Hero Labs description all the fonts should line up correctly, space padding is important in the above samples. So some lines may have extra spaces tacked at the end to make the highlights match up.
+
+
