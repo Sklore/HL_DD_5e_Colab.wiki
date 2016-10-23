@@ -16,3 +16,11 @@ To grant proficiency is a weapon:
 To grant proficiency with a skill:
 
 - perform hero.assign[ProfSkill.skSleight]
+
+To grant proficiency with a Tool:
+
+Add tag > 
+Group Id:ProfTool
+Tag Id: <tool HL thing name>
+Name: Tool Proper Name
+Abbrev: Tool Proper Name 
