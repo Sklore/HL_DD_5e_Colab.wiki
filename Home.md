@@ -34,6 +34,7 @@ Below are a list of categories that contain script examples. This collection is 
 - [[Armor Class]]
 - [[Bootstrapping Methods]]
 - [[Damage]]
+- [[Expertise]]
 - [[Health]]
 - [[Immunity]]
 - [[Initiative]]
