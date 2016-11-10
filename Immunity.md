@@ -32,4 +32,5 @@ Here's a list of code examples for the common damage types:
 - perform hero.assign[DamageImm.dt5CBPSAda]
 - perform hero.assign[DamageImm.dt5CBPSNon]
 - perform hero.assign[DamageImm.dt5CTrap]
+- perform hero.assign[CondImm.pcnPoison]
 
