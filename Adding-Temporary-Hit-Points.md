@@ -7,6 +7,7 @@ To add Temporary hit points to a class feature, do the following:<BR>
 5) Now, add a new Eval script to the thing with the following Settings:<BR><BR>
 
 Phase: Final/500<BR>
+Script Name: Calculate dark one's blessing temp Hp
 
 Code:<BR>
 <i>doneif (tagis[Helper.ShowSpec] = 0)<BR></i>
