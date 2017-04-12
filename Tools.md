@@ -14,7 +14,7 @@ Script:
       perform hero.child[gTooThieve].assign[Proficienc.Tool]
     else
       foreach pick in hero from BaseEquip where "ProfTool.gTooThieve"
-        perform eachpick.assign[Helper.ProfDouble]
+        perform hero.assign[ProfTooDbl.gTooThieve]
         nexteach
     endif
 
