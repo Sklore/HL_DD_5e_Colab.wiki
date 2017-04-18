@@ -46,6 +46,7 @@ Below are a list of categories that contain script examples. This collection is 
 - [[Speed]]
 - [[Spells]]
 - [[Tools]]
+- [[Hit Dice]]
 
 **Add a "extra damage" text to all melee weapon**
 
