@@ -40,6 +40,7 @@ Below are a list of categories that contain script examples. This collection is 
 - [[Immunity]]
 - [[Initiative]]
 - [[Language]]
+- [[Name Change]]
 - [[Pre-Requisites]]
 - [[Proficiency]]
 - [[Resistance]]
