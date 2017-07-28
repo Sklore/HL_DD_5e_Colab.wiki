@@ -10,15 +10,15 @@
 
 Example: 
 
-`    <bootstrap thing="wOtherMel">`
-      `<autotag group="AttackTarg" tag="1Target"/>`
-      `<autotag group="DamTypeOvr" tag="dtBludgeon"/>`
-      `<assignval field="wDieCount" value="4"/>`
-      `<assignval field="wDieSize" value="6"/>`
-      `<assignval field="wReach" value="5"/>`
-      `<assignval field="wDamExtra" value=" plus 7 (2d6) fire and 7 (2d6) piercing "/>`
-      `<assignval field="livename" value="Fireshield"/>`
-      `<assignval field="sbName" value="Fireshield"/>`
+`    <bootstrap thing="wOtherMel">
+      `<autotag group="AttackTarg" tag="1Target"/>
+      `<autotag group="DamTypeOvr" tag="dtBludgeon"/>
+      `<assignval field="wDieCount" value="4"/>
+      `<assignval field="wDieSize" value="6"/>
+      `<assignval field="wReach" value="5"/>
+      `<assignval field="wDamExtra" value=" plus 7 (2d6) fire and 7 (2d6) piercing "/>
+      `<assignval field="livename" value="Fireshield"/>
+      `<assignval field="sbName" value="Fireshield"/>
       `</bootstrap>`
 
 Fireshield. Melee Weapon Attack: +0 to hit,reach 5 ft., one target. Hit: 14 (4d6) bludgeoning plus 7 (2d6) fire and 7 (2d6) piercing damage. 
