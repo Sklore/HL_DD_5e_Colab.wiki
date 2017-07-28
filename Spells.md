@@ -38,24 +38,37 @@ sClass cHelpXXX <- where XXX is the abbreviation for the class that owns the spe
 Sometimes you use the spellcasting helper to create a spellcaster and give it a spell not in the normal spell list. Like warlock doesn't have Scorching Ray in its spell list you can:
 
 In Tags of Base Race:
+
 Group ID: ClsAllowSp
+
 TagID: (spell ID, like spScorRay)
+
 Name: Leave blank
+
 Abbrev: Leave blank
 
 **Quick way to give a race the correct casting slots without scripting**
 
 In Tags of Base Race:
+
 Group ID: Helper
+
 TagID: (base caster type = WarlocCast, FullCaster, HalfCaster, or 3rdCaster)
+
 Name: Leave Blank
+
 Abbrev: Leave Blank 
 
 **Overwrite spell name**
+
 Example: Innate casting for yuan-ti has an at will animal friendship (snakes only). 
+
 for it to show correct in the spells tab open the bootstrap for animal friendship
+
 Give it a field with the properties
+
 Field ID: sNameOver
+
 Value: Animal Friendship (Snakes Only)
 
 This updates the spell name on the appropriate tabs and not just on output. 
