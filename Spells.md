@@ -3,6 +3,7 @@ Make the spells tab appear:
 - perform hero.assign[Hero.Caster]
 
 **Class Tags - Spell List offered**
+
 sClass cHelpXXX <- where XXX is the abbreviation for the class that owns the spell list
 * cHelpBrd <- Bard
 * cHelpClr <- Cleric
@@ -42,14 +43,15 @@ TagID: (spell ID, like spScorRay)
 Name: Leave blank
 Abbrev: Leave blank
 
-** Quick way to give a race the correct casting slots without scripting **
+**Quick way to give a race the correct casting slots without scripting**
+
 In Tags of Base Race:
 Group ID: Helper
 TagID: (base caster type = WarlocCast, FullCaster, HalfCaster, or 3rdCaster)
 Name: Leave Blank
 Abbrev: Leave Blank 
 
-** Overwrite spell name **
+**Overwrite spell name**
 Example: Innate casting for yuan-ti has an at will animal friendship (snakes only). 
 for it to show correct in the spells tab open the bootstrap for animal friendship
 Give it a field with the properties
