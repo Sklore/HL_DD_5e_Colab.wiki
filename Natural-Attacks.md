@@ -7,6 +7,9 @@
 * wDieSize <- The size of the dice
 * wDamExtra <- any extra damage caused, this is put in after the word damage and then is padded at the end with the word damage.
 * wDamTypeOvr <- Overrides base damage type
+* wRangeNorm <- numerical value of short range
+* wRangeLong <- numerical value of long range
+* wAttackEff <- Additional text field after the " damage." added to the end of the Hit: string. 
 
 Example: 
 
