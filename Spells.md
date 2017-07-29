@@ -72,3 +72,17 @@ Field ID: sNameOver
 Value: Animal Friendship (Snakes Only)
 
 This updates the spell name on the appropriate tabs and not just on output. 
+
+****Inside a script call**** for a special ability, like Eldritch Blast modifiers:
+
+Set at Render 10000
+
+~ Change Eldritch Blast
+
+foreach pick in hero from BaseSpell where "thingid.spEldrBlas"
+
+  eachpick.field[livename].text = "Eldritch Blast (range 300 ft., +3 bonus to each damage roll)"
+
+  eachpick.field[sbName].text = "eldritch blast (range 300 ft., +3 bonus to each damage roll)"
+
+nexteach
