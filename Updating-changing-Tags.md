@@ -20,4 +20,4 @@ Instructions you can give:
 * tagreplace[Group Id.Tag Id,Group Id.Tag Id]
 * * Delete all copies of the first of those listed tags, then assign 1 copy of the second of those listed tags (this is a shortcut for delete[], then assign[]).
 
-(Those lists are actually just the most common operations - a more complete list is available here: http://hlkitwiki.wolflair.com/index.php5/Language_Intrinsics
+(Those lists are actually just the most common operations - a more complete list is available here: 
