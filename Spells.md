@@ -21,6 +21,7 @@ sClass cHelpXXX <- where XXX is the abbreviation for the class that owns the spe
 * Helper EquipAvail
 * Helper RaceSpell
 * Helper RitualSpel
+* Helper ItemSpell
 
 **Spell Tags - Usage Types**
 
