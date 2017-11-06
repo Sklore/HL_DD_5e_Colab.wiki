@@ -34,6 +34,11 @@ sClass cHelpXXX <- where XXX is the abbreviation for the class that owns the spe
 * Usage Active
 * Usage Hour
 
+Innate Spellcasting - Self Only
+Fields:
+Field Id: sNameMod
+Value: self only > Assign
+
 **Give a race access to a Spell without scripting**
 
 Sometimes you use the spellcasting helper to create a spellcaster and give it a spell not in the normal spell list. Like warlock doesn't have Scorching Ray in its spell list you can:
