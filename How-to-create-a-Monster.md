@@ -23,3 +23,24 @@ Let's step through creating a monster to see how it's done. For this example I w
 6. Type the description for the monster. 
 
 ![Example 2](https://i.imgur.com/eg9PcTd.png)
+
+7. Now I generally proceed to move top to bottom of each column from left to right. With that process in mind:
+8. The Goblin's hit points are listed as: 7 (2d6) so we need to set this up. 
+Hit Dice: 2
+Override Hit Dice Type: 6 (Not this will default based on the size of the monster so you don't have to put something here)
+Default Starting HP: 7
+
+8. Set the ability modifiers. The trick here is to start with 10 and add or subtract from 10 to get the required number. Using our Goblin example:
+STR 8 (10 - 8 = -2) So enter -2 in Strength Modifier. 
+DEX 14 (10 + 4 = 14) So enter 4 in Dexterity Modifier.  
+CON 10 (10 is the default option so you can leave this blank)
+INT 10 (10 is the default option so you can leave this blank)
+WIS 8 (10 - 8 = -2) So enter -2 in Wisdom Modifier)
+CHA 8 10 - 8 = -2) So enter -2 in Charisma Modifier) 
+
+9. Now we need to set the speed. The Goblin's speed is 30. The default movement speed is 30. We therefore don't need to enter anything. If the speed was 20 we would enter 20. Note: If you enter 30 and click Test Now you will notice this goes back to being blank, don't panic, that's how it works. 
+10. If the creature had other types of movement such as Burrowing, Climbing, Flight or Swimming you can set it using the Other Movement Type? button. Just tick what you need and then set the Speed? field to the distance. 
+
+![Example 3](https://i.imgur.com/g7AWar2.png)
+
+10. The Goblin is proficient in Stealth with a +6. So 
