@@ -1,4 +1,6 @@
-This page contains the tutorial information for entering monsters into Hero Labs. Most of it was written bij Joshua Plunkett. 
+This page contains the tutorial information for entering monsters into Hero Labs. Most of it was written bij Joshua Plunkett. It is aimed at people who have zero coding experience but want to help out.
+
+The original post can be found here: http://forums.wolflair.com/showthread.php?t=60965
 
 ## **First step: Preperation**
 
