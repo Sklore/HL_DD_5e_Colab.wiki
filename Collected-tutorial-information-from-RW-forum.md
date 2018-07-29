@@ -12,8 +12,8 @@ How to update to the latest Community Pack Build
 4. Restart Hero Lab. You now have the latest unreleased version of the Community Pack installed. 
 
 **Familiarise yourself with Github**
-1. Head back to GitHub and have a look at our site.
-2. Go into Issues > Official Mordenkainen's Tome of Foes Ticket
+1. Head back to GitHub and have a look at [our site](https://github.com/Sklore/HL_DD_5e_Colab).
+2. Go into Issues > [Official Mordenkainen's Tome of Foes Ticket](https://github.com/Sklore/HL_DD_5e_Colab/issues/834).
 3. This is where we are tracking our progress on this book. 
 4. Leave a comment stating what monster(s) you are going to work on. GitHub allows many people to work on the same content at the same time so if there are multiple people working the file it's important to remain coordinated. 
 5. Open Hero Lab
