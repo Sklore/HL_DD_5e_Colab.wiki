@@ -2,7 +2,7 @@
 
 This Wiki is run and managed by the community who use tools provided by Lone Wolf Development (Realm Works and Hero Lab Classic). We use this as a place to records How To tutorials on how to do different things with their tools. Check the applications listed below and feel free to apply for access to the Wiki should you want to contribute to this knowledge or the D&D 5e Community Pack for HLC.
 
-### This WIKI is currently under a re-development
+### This WIKI is currently under re-development
 
 # Hero Lab Classic (5e Game System)
 - [[Race]]
