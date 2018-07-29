@@ -17,6 +17,8 @@ This Wiki is run and managed by the community who use tools provided by Lone Wol
 - [[Monster]]
 
 # Realm Works
+- [[CSV to RW Import Tool]]
+- [[Realm Works Output Formatter]]
 
 ## WORK IN PROGRESS - PLEASE ADD TO THIS KNOWLEDGE
 
