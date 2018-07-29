@@ -19,7 +19,7 @@ Let's step through creating a monster to see how it's done. For this example I w
 ![Example 1](https://i.imgur.com/9e4INia.png)
 
 4. Change the name to match the monster. 
-5. Create a Unique ID for the monster. Every thing in HLC has a unique name. 
+5. Create a Unique ID for the monster. Every thing in HLC has a unique name. Take note of the naming conventions used and try to use them for any content you make. All races start with 'r' for example followed by a code that identifies who made the thing. The 5e Community Pack use '5C'. For your personal stuff use something custom like your initials. Then follows a description of the thing you are creating. The name I would use in this example is 'r5CGoblin'. Limit your names to 17 characters.
 6. Type the description for the monster. 
 
 ![Example 2](https://i.imgur.com/eg9PcTd.png)
