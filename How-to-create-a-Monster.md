@@ -17,3 +17,9 @@ Let's step through creating a monster to see how it's done. For this example I w
 3. Create the Race thing for the Golbin (Race > Race > New (Blank).
 
 ![Example 1](https://i.imgur.com/9e4INia.png)
+
+4. Change the name to match the monster. 
+5. Create a Unique ID for the monster. Every thing in HLC has a unique name. 
+6. Type the description for the monster. 
+
+![Example 2](https://i.imgur.com/eg9PcTd.png)
