@@ -1,4 +1,5 @@
-The Natural Attacks also need to be added. These are things like 'Bite' that are added to the monsters abilities and not as a weapon. They are easy to add and can be added via the Race thing. 
+Natural Attacks are things like 'Bite' that are added to the monsters abilities and not as a weapon. They are easy to add and can be added via the Race thing. 
+
 1. Click Race > Race and select your monster from the list.
 2. Click the Natural Attack's Edit button.
 3. Click the button to add a Bootstrap (Bootstrap is basically a fancy term for saying I want to connect this thing to another thing).
@@ -14,3 +15,11 @@ The Natural Attacks also need to be added. These are things like 'Bite' that are
 9. Adjust anything else you need to change. Note that for the ability above this is all I needed. Hero Lab managed the rest of the calculation. You can click Test Now and lookup the monster in Hero Lab to see the impact of your changes. I usually have the monster up in an open portfolio so that I can review the changes as I make them to a monster. 
 
 ![Picture 1](https://i.imgur.com/Kc67C6m.png)
+
+**You mentioned I could Change the Name?**
+Getting a bit more technical now but yes yes you can. Take note that this does not only apply to Natural Attacks. The scripting in Hero Lab is powerful. 
+1. The screen you were configuring above has some buttons on the right. One of which is called Fields. Click that. 
+2. Click to add another field x2. 
+3. Set the first Field Id: to sbName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
+4. Set the second Field Id: to wShortName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
+5. Why did you do that twice? Hero Lab has different copies of names to allow it to use them in different views. The wShortName is the name that appears in the Armory Column and the Weapons tab within HLC while the sbName is the one that is used in the StatBlock (Ctrl K > Show statblock summary window).
