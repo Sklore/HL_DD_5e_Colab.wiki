@@ -5,6 +5,7 @@ The Natural Attacks also need to be added. These are things like 'Bite' that are
 4. Search the list for the Natural Attack you need to add. 
 4.a If there is no match you can use something similar and change the name.
 5. A screen opens allowing you to configure the attack. It has a default that works on the standard mathematical calculations but you can adjust it. For this example i'm going to enter this Natural Attack:
+
 `Bite. Melee Weapon Attack: +17 to hit, reach 20 ft., one target. Hit: 28 (4d8+10) piercing damage.`
 6. Set # Dice to the number of dice that needs to be rolled.
 7. Set the Dice # Sides to the type of dice that needs to be rolled.
