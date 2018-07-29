@@ -34,3 +34,4 @@ How to update to the latest Community Pack Build
 4. Click on Race > Racial Special
 5. This is where the special abilities are done. 
 6. Check your monster stat block to see what needs to be added. If I'm doing the Adult Oblex for example all of these need to be made:
+![](https://i.imgur.com/oJRfwrh.png)
