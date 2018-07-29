@@ -10,3 +10,10 @@ No two monsters are the same. For that reason it's not possible to provide a sin
 Let's step through creating a monster to see how it's done. For this example I will use the Goblin from the 5e SRD.
 
 ![Goblin](https://i.imgur.com/4yh3Cnf.png)
+
+1. Start Hero Lab Classic and open the Hero Lab Editor (Hero Lab > Tools > Show Editor)
+2. Create a new data file to work on (File > New Data File).
+2.a Of course you can open an existing Data File and add to that also. But you should not modify D&D 5e Community Pack for personal changes. If you do your changes will be over-ridden the next time the Community Pack is updated. 
+3. Create the Race thing for the Golbin (Race > Race > New (Blank).
+
+![Example 1](https://i.imgur.com/9e4INia.png)
