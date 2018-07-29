@@ -1,5 +1,6 @@
 ## Hero Lab Editor
 - [[How to create a Monster]]
+-- [[How to add a Natural Attack]]
 - [[How to create Special Abilities]]
 - [[How to create an Attack Ability]]
 - [[How to create a Reaction]]
