@@ -3,6 +3,20 @@
 This Wiki is run and managed by the community who use tools provided by Lone Wolf Development (Realm Works and Hero Lab Classic). We use this as a place to records How To tutorials on how to do different things with their tools. Check the applications listed below and feel free to apply for access to the Wiki should you want to contribute to this knowledge or the D&D 5e Community Pack for HLC.
 
 ### This WIKI is currently under re-development
+# Welcome to the Community
+Before starting any work on the Hero Labs 5e Community Pack, please ensure you have read the articles below. This will ensure you have an understanding of the basic rules we have put in place to make managing the content easier. 
+
+- [[How Can I Help?]]
+- [[Enabling Debug Mode in Hero Labs]]
+- [[Accessing The Editor]]
+- [[Where The Custom Files Go]]
+- [[How To Use GitHub Web]]
+- [[How To Use GitHub External App]]
+- [[Naming Conventions]]
+- [[File Setup]]
+- [[Adding New Options to Hero Settings Window]]
+- [[How to upload your changes to GitHub]]
+- [[Non-Supported Product Statement]]
 
 # Hero Lab Classic (5e Game System)
 - [[Race]]
@@ -22,19 +36,7 @@ This Wiki is run and managed by the community who use tools provided by Lone Wol
 
 ## WORK IN PROGRESS - PLEASE ADD TO THIS KNOWLEDGE
 
-Before starting any work on the Hero Labs 5e Community Pack, please ensure you have read the articles below. This will ensure you have an understanding of the basic rules we have put in place to make managing the content easier. 
 
-- [[How Can I Help?]]
-- [[Enabling Debug Mode in Hero Labs]]
-- [[Accessing The Editor]]
-- [[Where The Custom Files Go]]
-- [[How To Use GitHub Web]]
-- [[How To Use GitHub External App]]
-- [[Naming Conventions]]
-- [[File Setup]]
-- [[Adding New Options to Hero Settings Window]]
-- [[How to upload your changes to GitHub]]
-- [[Non-Supported Product Statement]]
 
 Below is some information that will be useful. The majority of this information can be obtained from the Hero Labs help files. 
 
