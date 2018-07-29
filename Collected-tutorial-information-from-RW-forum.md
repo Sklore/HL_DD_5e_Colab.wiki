@@ -16,21 +16,21 @@ How to update to the latest Community Pack Build
 2. Go into Issues > Official Mordenkainen's Tome of Foes Ticket
 3. This is where we are tracking our progress on this book. 
 4. Leave a comment stating what monster(s) you are going to work on. GitHub allows many people to work on the same content at the same time so if there are multiple people working the file it's important to remain coordinated. 
+5. Open Hero Lab
+6. Enabled Data File Debugging (Develop > Enable Data File Debugging) (This just enables more advanced features. You can right click on things within Hero Lab to find out that things name for example)
+7. Open the Hero Lab Editor (Tools > Show Editor)
+8. Open the MTOF file (File > Open Data File > C:\ProgramData\Hero Lab\data\5e > COM_5ePack_MTOF - Monsters.User)
+9. This opens all the Monsters in the Editor. 
+
 
 ## **Second step: Entering Monsters in Hero Lab**
 
-**Now complete the monster in Hero Lab**
-1. Open Hero Lab
-2. Enabled Data File Debugging (Develop > Enable Data File Debugging) (This just enables more advanced features. You can right click on things within Hero Lab to find out that things name for example)
-3. Open the Hero Lab Editor (Tools > Show Editor)
-4. Open the MTOF file (File > Open Data File > C:\ProgramData\Hero Lab\data\5e > COM_5ePack_MTOF - Monsters.User)
-5. This opens all the Monsters in the Editor. 
-6. Click Race > Race to see a list of all the monsters. 
+1. Click Race > Race to see a list of all the monsters. 
 
 ![](https://i.imgur.com/DU6sfL3.png)
 
-7. Note that the majority of the work is complete. What needs to be completed is special abilities, actions, reactions, lair actions. They are not configured in the same 'thing' as a monster but made as new 'things' and linked back to the monster 'thing'. Yes 'thing' is a technical term for an object within Hero Lab.
-8. Pick the monster you want to do. 
-9. Click on Race > Racial Special
-10. This is where the special abilities are done. 
-11. Check your monster stat block to see what needs to be added. If I'm doing the Adult Oblex for example all of these need to be made:
+2. Note that the majority of the work is complete. What needs to be completed is special abilities, actions, reactions, lair actions. They are not configured in the same 'thing' as a monster but made as new 'things' and linked back to the monster 'thing'. Yes 'thing' is a technical term for an object within Hero Lab.
+3. Pick the monster you want to do. 
+4. Click on Race > Racial Special
+5. This is where the special abilities are done. 
+6. Check your monster stat block to see what needs to be added. If I'm doing the Adult Oblex for example all of these need to be made:
