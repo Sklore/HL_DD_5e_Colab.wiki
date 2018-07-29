@@ -35,3 +35,17 @@ How to update to the latest Community Pack Build
 5. This is where the special abilities are done. 
 6. Check your monster stat block to see what needs to be added. If I'm doing the Adult Oblex for example all of these need to be made:
 ![](https://i.imgur.com/oJRfwrh.png)
+7. You make these one at a time in the editor. 
+
+**## So How Do I Make This Stuff?**
+1. Click New (Blank) for the new ability you are making. 
+2. In the Name you type the name. 
+3. In the description you type the description.
+3.a IMPORTANTWe do not include descriptive text. Only the mechanical elements of the description. We change the text by 10%.
+4. You give it a unique ID. 
+4.a IMPORTANT Please use the naming convention of ra5C<AbilityName>. This tells us that this thing belongs to the Community Pack. You can set the 5C bit to automatically appear by going Tools > Set User Identifier > 5C > Ok
+Note: hero lab currently allows names up to 20 characters long but we have got wind that this will be changed back to 17. Therefore please limit your unique ids to 17 characters. 
+5. Set the Feature Type per the stat block. This is a Special Ability in the stat block so I tick 'Special'.
+6. Click Test Now.
+7. Congratulations you just made a Special Ability. 
+8. You can make as many things as you like this way. They are not yet linked to the monsters. 
