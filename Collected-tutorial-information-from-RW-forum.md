@@ -2,7 +2,7 @@ This page contains the tutorial information for entering monsters into Hero Labs
 
 The original post can be found here: http://forums.wolflair.com/showthread.php?t=60965
 
-## **First step: Preperation**
+## **First step: Preparation**
 
 How to update to the latest Community Pack Build
 1. Sign up for a GitHub Account. This is a necessary step because this is where we work. 
