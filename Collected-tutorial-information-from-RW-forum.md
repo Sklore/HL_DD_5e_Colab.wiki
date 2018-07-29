@@ -1,6 +1,6 @@
 This page contains the tutorial information for entering monsters into Hero Labs. Most of it was written bij Joshua Plunkett. 
 
-**First step: Preperation**
+## **First step: Preperation**
 
 How to update to the latest Community Pack Build
 1. Sign up for a GitHub Account. This is a necessary step because this is where we work. 
