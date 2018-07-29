@@ -5,7 +5,7 @@ The original post can be found here: http://forums.wolflair.com/showthread.php?t
 ## **First step: Preparation**
 
 How to update to the latest Community Pack Build
-1. Sign up for a GitHub Account. This is a necessary step because this is where we work. 
+1. Sign up for a [Github](https://github.com/) Account. This is a necessary step because this is where we work. 
 2. Download the latest build of the Community Pack from the Github.
 2. Open Hero Lab and go: Tools > Explore Folders > Game System Data Folder
 3. This will open a folder and in here you need to put all the files that were in the download above (when you update the community pack from within Hero Lab all that is really happening is the latest version of the files are being put into this folder).
