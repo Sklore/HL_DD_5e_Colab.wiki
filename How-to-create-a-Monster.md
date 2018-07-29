@@ -43,4 +43,59 @@ CHA 8 10 - 8 = -2) So enter -2 in Charisma Modifier)
 
 ![Example 3](https://i.imgur.com/g7AWar2.png)
 
-10. The Goblin is proficient in Stealth with a +6. So 
+11. The goblin wear's armour so we don't need to set a Natural Armor Bonus. We will add armor in Hero Lab later just like you do a normal character. 
+12. We need to define this as a Monster. So we change the Race Category to NPC Race. 
+- Normal (Player) Race - As it sounds. Use this for races the players can pick. 
+- NPC Race - These are monster races that cannot be picked by the players. 
+- Custom Monster - I've never had to use to option.
+13. Click the NPC Race Type button and select Humanoid. 
+14. Click the NPC Race Type Tags button and select Goblonoid. 
+15. In the challenge rating enter .144.
+16. Set the size to Small. 
+17. Click the Automatic Languages button and click to Add Another Bootstrap. Tick Common and Goblin and click OK. 
+18. Click the Skill Proficiencies button and tick Stealth and click OK. You can select from single or double proficiency. To get to +6 you need double proficiency. I usually just try normal proficiency and if it's not enough I change it to double. You can do this by clicking the Test Now! button and trying to create the monster in Hero Lab. 
+19. Next we need to add the Darkvision ability. Click the Racial Special Abilities button and search for Darkvision. Tick it and click ok. Change the Value? field to match the range of the darkvision which in this case is 60.
+20. The Goblin uses the following: Leather Armor, Shield, Scimitar and Shortbow. Look those things up in the PHB. Leather armor is a Light Armor. Scimitar and Shortbow are both Simple Weapons. Therefore we have a choice. We can make the Goblin proficient in these specific armor/weapons or we can make it proficient in these armor/weapon categories. The categories is a better choice as this empowers the DM to modify the armor and weapons within the same category and create more interesting monsters. Click the Weapon / Armor Group button and tick Simple Weapons, Shields and Light Armor. Click OK
+21. I'm going to skip the Nimble Escape ability and come back to that. 
+22. Click the Default Alignment button. A goblin is Neutral Evil so tick the first Neutral option and the Evil option. Click OK. 
+
+![Example 4](https://i.imgur.com/W3tVrXZ.png)
+
+At this stage you have finished everything that needs to be configured on the Goblins Race object. We call the object itself a 'thing'. Click the Test Now! button to save your changes and send them to Hero Lab. You can create a new monster in Hero Lab and select your new Goblin as the race option to see what you have done. 
+
+We still need to add the Nimble Escape ability. This is a different 'thing' so lets do that now. 
+Note: Nimble Escape already exists. You could just select it in the Racial Special Abilities button and link (aka bootstrap) the existing Nimble Escape to your character. This is a tutorial though so let's do it properly. 
+
+1. Within the Editor select the Race tab and then the Racial Special tab. 
+2. Click New (Blank) for the new ability you are making. 
+3. In the Name you type the name. 
+4. In the description you type the description.
+5. You give it a unique ID. Again take note of the naming convention. Anything created for the Community Pack needs to have 5C in the name. 
+**Note:** hero lab currently allows names up to 20 characters long but we have got wind that this will be changed back to 17. Therefore please limit your unique ids to 17 characters. 
+6. Set the Feature Type per the stat block. This is a Special Ability in the stat block so I tick 'Special'.
+7. Click Test Now.
+
+![Example 5](https://i.imgur.com/CDGqZsj.png)
+
+8. You new Special Ability will now be an option available to the Goblin race thing you made above. Let's go back and link them up. 
+9. Click Race > Race > Select your Goblin. 
+10. Click the Racial Special Abilities button and Click to add another bootstrap. 
+11. Find Nimble Escape in the list, tick it and click ok. 
+12. Click OK and then Test Now!
+
+![Completed](https://i.imgur.com/89kg5IS.png)
+
+That's it for the Editor! We have done everything we need to do for our Goblin and can now use him in Hero Lab. He's still missing armor and weapons though so we will add those next. 
+
+Back in Hero Lab create the Goblin just like you would a normal character just create it as a Non-Player Character. Add the Leather Armor, Shield, Scimitar and Shortbow to the monster. If you are making this for your own personal use you may like to add a picture at this stage. You can do that through the Personal tab within Hero Lab. 
+
+The last step is to make our monster available from the Encounter Builder. This is quite easy. Click Save Portfolio As to save the file you just created. Make sure it contains only the monsters you want to be available in the Encounter Builder.  
+Name the file what ever you like but make sure you save it as a *.stock file. You do this by setting the File Name: field to <yourname.stock> and then save the file in your Hero Lab 5e Data folder. The default location for this is noted below. 
+
+C:\ProgramData\Hero Lab\data\5e
+
+That's it. You have now completed your first complete monster in Hero Lab. Congratulations. 
+
+
+
+
