@@ -17,7 +17,9 @@ Natural Attacks are things like 'Bite' that are added to the monsters abilities 
 ![Picture 1](https://i.imgur.com/Kc67C6m.png)
 
 **You mentioned I could Change the Name?**
+
 Getting a bit more technical now but yes yes you can. Take note that this does not only apply to Natural Attacks. The scripting in Hero Lab is powerful. 
+
 1. The screen you were configuring above has some buttons on the right. One of which is called Fields. Click that. 
 2. Click to add another field x2. 
 3. Set the first Field Id: to sbName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
