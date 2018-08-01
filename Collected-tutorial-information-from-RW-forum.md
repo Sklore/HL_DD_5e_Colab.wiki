@@ -63,14 +63,14 @@ So how do I link what I made to the monster?
 
 ![](https://i.imgur.com/LIfFapV.png)
 
-**## Additional information**
+## **Additional information**
 
 Of course, many abilities do not fit the above description and there are many exceptions to these guidelines. These will require additional configuration. We will discuss them now: 
 
 # **Legendary Actions**
 For these you need to set how many Legendary Actions are used when the ability is used. Set these using the Legendary Actions drop down within the Racial Special thing. The Feature Type for these is 'Legendary'. You don't need to worry about the instructional text at the start of the Legendary actions part of the stat block. Hero Lab adds this all in itself so just make the individual Legendary Actions. 
 
-**# Limited Use Abilities**
+# **Limited Use Abilities**
 There will be some Racial Specials that have limited uses. 2/day or Recharge 5-6 for example. Just follow the basic steps of adding a special ability but do NOT include the limited use text in the name. Hero Lab adds this itself. See below on how to set these up. 
 
 1) Follow the basic instructions for adding a special ability.
