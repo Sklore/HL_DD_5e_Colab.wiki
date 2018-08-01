@@ -48,7 +48,7 @@ You are now ready to begin.
 Note: hero lab currently allows names up to 20 characters long but we have got wind that this will be changed back to 17. Therefore please limit your unique ids to 17 characters. 
 5. Set the Feature Type per the stat block. This is a Special Ability in the stat block so I tick 'Special'.
 6. Click Test Now.
-7. Congratulations you just made a Special Ability. 
+7. Congratulations! You just made a Special Ability. 
 8. You can make as many things as you like this way. They are not yet linked to the monsters. 
 
 **## Adding your new ability to the monster profile**
@@ -67,16 +67,16 @@ So how do I link what I made to the monster?
 
 Of course, many abilities do not fit the above description and there are many exceptions to these guidelines. These will require additional configuration. We will discuss them now: 
 
-
 # **Legendary Actions**
 For these you need to set how many Legendary Actions are used when the ability is used. Set these using the Legendary Actions drop down within the Racial Special thing. The Feature Type for these is 'Legendary'. You don't need to worry about the instructional text at the start of the Legendary actions part of the stat block. Hero Lab adds this all in itself so just make the individual Legendary Actions. 
 
-Limited Use Abilities
-There will be some Racial Specials that have limited uses. 2/day or Recharge 5-6 for example. Do not include the limited use text in the name. Hero Lab adds this itself. See below on how to set these up. 
+**# Limited Use Abilities**
+There will be some Racial Specials that have limited uses. 2/day or Recharge 5-6 for example. Just follow the basic steps of adding a special ability but do NOT include the limited use text in the name. Hero Lab adds this itself. See below on how to set these up. 
 
-2/day: Set Base Charges to 2. Set Usage Period? to /day
-Recharge 5-6: Set Recharge to 5-6. 
-
+1) Follow the basic instructions for adding a special ability.
+2) Do NOT include the limited use text in the name. So when adding the ability "Lightning Strike (Recharge 6)" the name will be "Lightning Strike". 
+3) For charged abilities: Scroll down and find the box for "Base Charges". Here you will set charges. So, if the ability can be used twice a day you will type "2". Adjust "Usage Period" as well. 
+4) For abilities with a recharge adjust "Recharge". So for instance, for the Lightning Strike ability above I select "5-6".
 ![](https://i.imgur.com/JikfPve.png)
 
 
