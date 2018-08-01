@@ -50,6 +50,7 @@ Note: hero lab currently allows names up to 20 characters long but we have got w
 6. Click Test Now.
 7. Congratulations! You just made a Special Ability. 
 8. You can make as many things as you like this way. They are not yet linked to the monsters. 
+![](https://i.imgur.com/JikfPve.png)
 
 ## **Final Step: Adding your new ability to the monster profile**
 
@@ -62,6 +63,16 @@ So how do I link what I made to the monster?
 6. Click Test Now. 
 
 ![](https://i.imgur.com/LIfFapV.png)
+
+CONGRATULATIONS. YOU HAVE JUST ADDED A SPECIAL ABILITY TO A MONSTER!
+
+You can test this by creating a new Portfolio in Hero Lab and adding an NPC to it. Select the monster from the Race list and inspect the Stat Block for the changes you have made. 
+
+A note on weapons and armour: We do not add weapons and armour to monsters through the Editor. This is done through Hero Lab just like you do with a character. Ignore those for now. That's a different tutorial. 
+
+Now repeat the steps above to create as many special abilities and actions as you have time to provide. The more people we get doing this the quicker we all benefit. 
+
+Update the [tracking board](https://github.com/Sklore/HL_DD_5e_Colab/projects/3?add_cards_query=is%3Aopen) to let us know what you have done and Joshua will be in contact to take you to the next step of uploading your changes to GitHub.
 
 ## **Additional information**
 
@@ -77,13 +88,8 @@ There will be some Racial Specials that have limited uses. 2/day or Recharge 5-6
 2) Do NOT include the limited use text in the name. So when adding the ability "Lightning Strike (Recharge 6)" the name will be "Lightning Strike". 
 3) For charged abilities: Scroll down and find the box for "Base Charges". Here you will set charges. So, if the ability can be used twice a day you will type "2". Adjust "Usage Period" as well. 
 4) For abilities with a recharge adjust "Recharge". So for instance, for the Lightning Strike ability above I select "5-6".
-![](https://i.imgur.com/JikfPve.png)
 
-
-
-
-
-How do I add a Natural Attack?
+# **Natural Attacks**
 The Natural Attacks also need to be added. These are things like 'Bite' that are added to the monsters abilities and not as a weapon. They are easy to add and can be added via the Race thing. 
 1. Click Race > Race and select your monster from the list.
 2. Click the Natural Attack's Edit button.
@@ -108,15 +114,7 @@ Getting a bit more technical now but yes yes you can. Take note that this does n
 4. Set the second Field Id: to wShortName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
 5. Why did you do that twice? Hero Lab has different copies of names to allow it to use them in different views. The wShortName is the name that appears in the Armory Column and the Weapons tab within HLC while the sbName is the one that is used in the StatBlock (Ctrl K > Show statblock summary window).
 
-CONGRATULATIONS. YOU HAVE JUST ADDED A SPECIAL ABILITY TO A MONSTER!
 
-You can test this by creating a new Portfolio in Hero Lab and adding an NPC to it. Select the monster from the Race list and inspect the Stat Block for the changes you have made. 
-
-A note on weapons and armour: We do not add weapons and armour to monsters through the Editor. This is done through Hero Lab just like you do with a character. Ignore those for now. That's a different tutorial. 
-
-Now repeat the steps above to create as many special abilities and actions as you have time to provide. The more people we get doing this the quicker we all benefit. 
-
-Update the comments in the GitHub to let us know what you have done and I will be in contact to take you to the next step of uploading your changes to GitHub.
 
 As you get more comfortable with the process you will quickly learn that you may be able to reduce your efforts by searching the Racial Special Abilities list before you make a new one. 
 
