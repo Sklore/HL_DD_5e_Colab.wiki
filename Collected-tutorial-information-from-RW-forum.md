@@ -1,6 +1,4 @@
-This page contains the tutorial information for entering monsters into Hero Labs. It is aimed at people who have zero coding experience but want to help out.
-
-(I will be editing this over the coming days)
+This page contains all the collected tutorial information for entering monsters into Hero Labs. It is aimed at people who have zero coding experience but want to help out. At the moment, this guide is specifically written with Mordekainens Tome of Beasts in mind but when we start working on the next project I will update the information below where it is required.
 
 The original post can be found here: http://forums.wolflair.com/showthread.php?t=60965
 
