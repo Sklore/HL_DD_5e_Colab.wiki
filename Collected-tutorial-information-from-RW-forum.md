@@ -24,6 +24,7 @@ How to update to the latest Community Pack Build
 8. Open the MTOF file (File > Open Data File > C:\ProgramData\Hero Lab\data\5e > COM_5ePack_MTOF - Monsters.User)
 9. This opens all the Monsters in the Editor. You will save your work in this local file.
 
+You are now ready to begin.
 
 ## **Second step: Entering Monsters in Hero Lab**
 
@@ -31,7 +32,7 @@ How to update to the latest Community Pack Build
 
 ![](https://i.imgur.com/DU6sfL3.png)
 
-2. Note that the majority of the work is complete. What needs to be completed is special abilities, actions, reactions, lair actions. They are not configured in the same 'thing' as a monster but made as new 'things' and linked back to the monster 'thing'. Yes 'thing' is a technical term for an object within Hero Lab. Right now this means any special abilities but also natural attacks and stuff like legendary resistance etc. 
+2. Note that the majority of the work is complete. We still need to add all special abilities, actions, reactions, lair actions. They are not configured in the same 'thing' as a monster but made as new 'things' and linked back to the monster 'thing'. Yes 'thing' is a technical term for an object within Hero Lab. Right now this means any special abilities but also natural attacks and stuff like legendary resistance etc. 
 3. Pick the monster you want to do. 
 4. Click on Race > Racial Special
 5. This is where the special abilities are done. 
@@ -39,32 +40,20 @@ How to update to the latest Community Pack Build
 ![](https://i.imgur.com/oJRfwrh.png)
 7. You make these one at a time in the editor. 
 
-**## So How Do I Make This Stuff?**
-1. Click New (Blank) for the new ability you are making. 
+**## Adding an ability**
+1. Click bottom-left button "New (Blank)" so you can setup the new ability. 
 2. In the Name you type the name. 
 3. In the description you type the description.
-3.a IMPORTANTWe do not include descriptive text. Only the mechanical elements of the description. We change the text by 10%.
+3.a IMPORTANT: We do not include descriptive text. Only the mechanical elements of the description. We change the text by 10%.
 4. You give it a unique ID. 
-4.a IMPORTANT Please use the naming convention of ra5C<AbilityName>. This tells us that this thing belongs to the Community Pack. You can set the 5C bit to automatically appear by going Tools > Set User Identifier > 5C > Ok
+4.a **IMPORTANT** Please use the naming convention of ra5C<AbilityName>. This tells us that this thing belongs to the Community Pack. You can set the 5C bit to automatically appear by going Tools > Set User Identifier > 5C > Ok
 Note: hero lab currently allows names up to 20 characters long but we have got wind that this will be changed back to 17. Therefore please limit your unique ids to 17 characters. 
 5. Set the Feature Type per the stat block. This is a Special Ability in the stat block so I tick 'Special'.
 6. Click Test Now.
 7. Congratulations you just made a Special Ability. 
 8. You can make as many things as you like this way. They are not yet linked to the monsters. 
 
-Additional Things to Add
-Occasionally there will be things that require additional configuration. 
-
-Legendary Actions
-For these you need to set how many Legendary Actions are used when the ability is used. Set these using the Legendary Actions drop down within the Racial Special thing. The Feature Type for these is 'Legendary'. You don't need to worry about the instructional text at the start of the Legendary actions part of the stat block. Hero Lab adds this all in itself so just make the individual Legendary Actions. 
-
-Limited Use Abilities
-There will be some Racial Specials that have limited uses. 2/day or Recharge 5-6 for example. Do not include the limited use text in the name. Hero Lab adds this itself. See below on how to set these up. 
-
-2/day: Set Base Charges to 2. Set Usage Period? to /day
-Recharge 5-6: Set Recharge to 5-6. 
-
-![](https://i.imgur.com/JikfPve.png)
+**## Adding your new ability to the monster profile**
 
 So how do I link what I made to the monster?
 1. Go back to the Monsters thing (Race > Race > Select Monster)
@@ -75,6 +64,26 @@ So how do I link what I made to the monster?
 6. Click Test Now. 
 
 ![](https://i.imgur.com/LIfFapV.png)
+
+**## Additional information**
+
+Of course, many abilities do not fit the above description and there are many exceptions to these guidelines. These will require additional configuration. We will discuss them now: 
+
+
+# **Legendary Actions**
+For these you need to set how many Legendary Actions are used when the ability is used. Set these using the Legendary Actions drop down within the Racial Special thing. The Feature Type for these is 'Legendary'. You don't need to worry about the instructional text at the start of the Legendary actions part of the stat block. Hero Lab adds this all in itself so just make the individual Legendary Actions. 
+
+Limited Use Abilities
+There will be some Racial Specials that have limited uses. 2/day or Recharge 5-6 for example. Do not include the limited use text in the name. Hero Lab adds this itself. See below on how to set these up. 
+
+2/day: Set Base Charges to 2. Set Usage Period? to /day
+Recharge 5-6: Set Recharge to 5-6. 
+
+![](https://i.imgur.com/JikfPve.png)
+
+
+
+
 
 How do I add a Natural Attack?
 The Natural Attacks also need to be added. These are things like 'Bite' that are added to the monsters abilities and not as a weapon. They are easy to add and can be added via the Race thing. 
