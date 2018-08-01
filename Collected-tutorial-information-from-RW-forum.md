@@ -38,7 +38,7 @@ You are now ready to begin.
 ![](https://i.imgur.com/oJRfwrh.png)
 7. You make these one at a time in the editor. 
 
-**## Adding an ability**
+## **Adding an ability**
 1. Click bottom-left button "New (Blank)" so you can setup the new ability. 
 2. In the Name you type the name. 
 3. In the description you type the description.
@@ -51,7 +51,7 @@ Note: hero lab currently allows names up to 20 characters long but we have got w
 7. Congratulations! You just made a Special Ability. 
 8. You can make as many things as you like this way. They are not yet linked to the monsters. 
 
-**## Adding your new ability to the monster profile**
+## **Final Step: Adding your new ability to the monster profile**
 
 So how do I link what I made to the monster?
 1. Go back to the Monsters thing (Race > Race > Select Monster)
