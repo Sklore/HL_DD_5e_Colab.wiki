@@ -16,13 +16,13 @@ How to update to the latest Community Pack Build
 **Familiarise yourself with Github**
 1. Head back to GitHub and have a look at [our site](https://github.com/Sklore/HL_DD_5e_Colab).
 2. Go into Issues > [Official Mordenkainen's Tome of Foes Ticket](https://github.com/Sklore/HL_DD_5e_Colab/issues/834).
-3. This is where we are tracking our progress on this book. 
-4. Leave a comment stating what monster(s) you are going to work on. GitHub allows many people to work on the same content at the same time so if there are multiple people working the file it's important to remain coordinated. 
+3. This is where we are discuss our progress on this book. 
+4. For MTOF, also check the [tracking board](https://github.com/Sklore/HL_DD_5e_Colab/projects/3?add_cards_query=is%3Aopen). Currently, we are working by the letter, so choose a letter that's not already being worked on and update the tracking board and set it as 'in progress'. 
 5. Open Hero Lab
-6. Enabled Data File Debugging (Develop > Enable Data File Debugging) (This just enables more advanced features. You can right click on things within Hero Lab to find out that things name for example)
+6. Enabled Data File Debugging (Develop > Enable Data File Debugging) (This just enables more advanced features. You can right click on things within Hero Lab to find out that things name for example, a feature that you will use later)
 7. Open the Hero Lab Editor (Tools > Show Editor)
 8. Open the MTOF file (File > Open Data File > C:\ProgramData\Hero Lab\data\5e > COM_5ePack_MTOF - Monsters.User)
-9. This opens all the Monsters in the Editor. 
+9. This opens all the Monsters in the Editor. You will save your work in this local file.
 
 
 ## **Second step: Entering Monsters in Hero Lab**
@@ -31,7 +31,7 @@ How to update to the latest Community Pack Build
 
 ![](https://i.imgur.com/DU6sfL3.png)
 
-2. Note that the majority of the work is complete. What needs to be completed is special abilities, actions, reactions, lair actions. They are not configured in the same 'thing' as a monster but made as new 'things' and linked back to the monster 'thing'. Yes 'thing' is a technical term for an object within Hero Lab.
+2. Note that the majority of the work is complete. What needs to be completed is special abilities, actions, reactions, lair actions. They are not configured in the same 'thing' as a monster but made as new 'things' and linked back to the monster 'thing'. Yes 'thing' is a technical term for an object within Hero Lab. Right now this means any special abilities but also natural attacks and stuff like legendary resistance etc. 
 3. Pick the monster you want to do. 
 4. Click on Race > Racial Special
 5. This is where the special abilities are done. 
