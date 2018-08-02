@@ -55,10 +55,10 @@ Note: hero lab currently allows names up to 20 characters long but we have got w
 ## **Final Step: Adding your new ability to the monster profile**
 
 So how do I link what I made to the monster?
-1. Go back to the Monsters thing (Race > Race > Select Monster)
-2. Locate the Racial Special Abilities button and press that.
-3. Click to Add Bootstrap
-4. A list will open. Search for the Special Ability you made and tick it. 
+1. Go back to the Monsters thing (Race > Race > Select Monster). 
+2. Locate the Racial Special Abilities button and press that. It's about halfway down the monster screen.
+3. Click "Click to Add Another Bootstrap".
+4. A list will open. The abilities you've added earlier will be in the list. Search for the Special Ability you made and tick it. Remember to check the name. If you're working on MTOB the name convention will be "ra5C(abilityname)".
 5. Press ok and ok again. 
 6. Click Test Now. 
 
