@@ -92,6 +92,10 @@ There will be some Racial Specials that have limited uses. 2/day or Recharge 5-6
 # **Multiattacks**
 On the race editor after natural attacks you should see a dropdown for multiattack. If you choose multiattack you have to type the multiattack text in the field below that in order for it to show up. 
 
+1) Select "Multiattack" from the Multiattack ability dropdown menu.
+2) Type the multiattack ability text from the monster profile in "Multiattack Text".
+3) Test Now!
+
 # **Natural Attacks**
 The Natural Attacks also need to be added. These are things like 'Bite' that are added to the monsters abilities and not as a weapon. They are easy to add and can be added via the Race thing. 
 1. Click Race > Race and select your monster from the list.
