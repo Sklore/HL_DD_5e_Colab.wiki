@@ -89,6 +89,9 @@ There will be some Racial Specials that have limited uses. 2/day or Recharge 5-6
 3) For charged abilities: Scroll down and find the box for "Base Charges". Here you will set charges. So, if the ability can be used twice a day you will type "2". Adjust "Usage Period" as well. 
 4) For abilities with a recharge adjust "Recharge". So for instance, for the Lightning Strike ability above I select "5-6".
 
+# **Multiattacks**
+On the race editor after natural attacks you should see a dropdown for multiattack. If you choose multiattack you have to type the multiattack text in the field below that in order for it to show up. 
+
 # **Natural Attacks**
 The Natural Attacks also need to be added. These are things like 'Bite' that are added to the monsters abilities and not as a weapon. They are easy to add and can be added via the Race thing. 
 1. Click Race > Race and select your monster from the list.
@@ -104,37 +107,16 @@ Bite. Melee Weapon Attack: +17 to hit, reach 20 ft., one target. Hit: 28 (4d8+10
 8. Set the Reach to 20 to reflect the 20ft. range. 
 9. Adjust anything else you need to change. Note that for the ability above this is all I needed. Hero Lab managed the rest of the calculation. You can click Test Now and lookup the monster in Hero Lab to see the impact of your changes. I usually have the monster up in an open portfolio so that I can review the changes as I make them to a monster. 
 
-![](https://imgur.com/Kc67C6m)
+# **Range Natural attacks: **
 
-You mentioned I could Change the Name?
-Getting a bit more technical now but yes yes you can. Take note that this does not only apply to Natural Attacks. The scripting in Hero Lab is bloody powerful. 
-1. The screen you were configuring above has some buttons on the right. One of which is called Fields. Click that. 
-2. Click to add another field x2. 
-3. Set the first Field Id: to sbName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
-4. Set the second Field Id: to wShortName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
-5. Why did you do that twice? Hero Lab has different copies of names to allow it to use them in different views. The wShortName is the name that appears in the Armory Column and the Weapons tab within HLC while the sbName is the one that is used in the StatBlock (Ctrl K > Show statblock summary window).
+As a bit of a more advanced lesson. Lets say you needed to add the following ability. It is considered a Natural Attack within Hero Lab. 
 
-
-
-As you get more comfortable with the process you will quickly learn that you may be able to reduce your efforts by searching the Racial Special Abilities list before you make a new one. 
-
-Many of the Racial Special Abilities get reused in monster stat blocks. Amphibious for example. We have god knows how many copies of that available. As long as the thing has the 5C in the name you know it is part of the community pack already. So linking to that won't cause any issues for the user so you can safely re-use it. 
-
-Note however that the description texts may not match what you need so it's a good idea to check them once you have added one by looking the monster up in Hero Lab.
-
-Range Natural attacks: 
-
-As a bit of a more advanced lesson. 
-
-I just needed to add the following ability. It is considered a Natural Attack within Hero Lab. 
-
-Quote:
-Spit Rock. Ranged Weapon Attack: +17 to hit, range 120/240 ft., one target. Hit: 31 (6d8+10) bludgeoning damage.
-So i added the Natural Attack using the same process I mention above. I used 'wOtherRng' at the Natural Attack thing that I bootstrap to my monster. When I loaded this up in Hero Lab though it had a range of 0ft. I needed it to show the 120/240ft.
+> Spit Rock. Ranged Weapon Attack: +17 to hit, range 120/240 ft., one target. Hit: 31 (6d8+10) bludgeoning damage.
+> So i added the Natural Attack using the same process I mention above. I used 'wOtherRng' at the Natural Attack thing that I bootstrap to my monster. When I loaded this up in Hero Lab though it had a range of 0ft. I needed it to show the 120/240ft.
 
 ![](https://i.imgur.com/nmIGN4N.png)
 
-The Reach option within the wOtherRng config did not work. So I needed to find out what field to modify on this bootstrapped item in order to modify it. This is how I did that. 
+You will quickly find out that the Reach option within the wOtherRng config will not work. So you need to find out what field to modify on this bootstrapped item in order to modify it. This is how I did that. 
 
 1. From within HLC make sure Data File Debugging is enabled. You do this from HLC > Develop > Enable Data File Debugging.
 2. This enables the ability to right click on elements within Hero Lab and obtain more information. 
@@ -156,9 +138,30 @@ The Reach option within the wOtherRng config did not work. So I needed to find o
 
 12. Click ok and then ok and then click Test Now to confirm your changes and review them in HLC to confirm they worked. 
 
+
+![](https://imgur.com/Kc67C6m)
+
+# **Changing ability names**
+
+Getting a bit more technical now but yes yes you can. Take note that this does not only apply to Natural Attacks. The scripting in Hero Lab is bloody powerful. 
+1. The screen you were configuring above has some buttons on the right. One of which is called Fields. Click that. 
+2. Click to add another field x2. 
+3. Set the first Field Id: to sbName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
+4. Set the second Field Id: to wShortName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
+5. Why did you do that twice? Hero Lab has different copies of names to allow it to use them in different views. The wShortName is the name that appears in the Armory Column and the Weapons tab within HLC while the sbName is the one that is used in the StatBlock (Ctrl K > Show statblock summary window).
+
+
+
+As you get more comfortable with the process you will quickly learn that you may be able to reduce your efforts by searching the Racial Special Abilities list before you make a new one. 
+
+Many of the Racial Special Abilities get reused in monster stat blocks. Amphibious for example. We have god knows how many copies of that available. As long as the thing has the 5C in the name you know it is part of the community pack already. So linking to that won't cause any issues for the user so you can safely re-use it. 
+
+Note however that the description texts may not match what you need so it's a good idea to check them once you have added one by looking the monster up in Hero Lab.
+
+
 Further info on Natural Attacks: 
 
-On the race editor after natural attacks you should see a dropdown for multiattack. If you choose multiattack you have to type the multiattack text in the field below that in order for it to show up. 
+
 
 For the stab and strike, what you do is choose "Other Melee Natural Attack" under Natural Attacks and put in the information. To the right of each attack are 4 buttons, one is a button that says "Fields". If you click that button you must add 2 fields:
 
