@@ -184,6 +184,18 @@ By adding the Innate Spells to the monster all that was displayed by default is 
 
 ![](https://i.imgur.com/dqCRl7Y.png)
 
+# **Adding special information to spells**
+
+Oftentimes there will be adjustments to spells in the monster profile. Lets take the following example:
+
+> Alter Self (can become Medium when changing his appearance)
+
+1) Find the spell in the list of spells (under "Innate spells" in the monster page).
+2) Click "Fields"
+3) Click "Click to add another field"
+4) Add a field with Field Id as "sNameMod" and enter the custom text in Value. In our example we'd type "can become Medium when changing his appearance".
+
+Important: leave out any brackets. HL will add these automatically for you. 
 
 
 
@@ -292,19 +304,4 @@ Anything added to the On-Hit effects occurs after a full stop as a new sentence.
 
 About bonus damage/fields and ()
 
-
-Originally Posted by FreakFire74  View Post
-My spells are showing a weird extra 3/day. I tried unchecking/removing things but it stays as it is. Any idea?
-In the field you have entered the following:
-
-Quote:
-Field Id: sNameMod Value: (as 5th-level spell)
-Change it to
-
-Quote:
-Field Id: sNameMod Value: as 5th-level spell
-Quote:
-Originally Posted by FreakFire74  View Post
-In 'field' I did not manually type 3/day. It's somehow added to the extra text.
-This is happening because you have the 3/day set in the Total Charges and Usage Period and yes Hero Lab will add this for you.
 
