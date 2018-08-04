@@ -198,7 +198,6 @@ Oftentimes there will be adjustments to spells in the monster profile. Lets take
 Important: leave out any brackets. HL will add these automatically for you. 
 
 
-
 # **Changing ability names**
 
 Getting a bit more technical now but yes yes you can. Take note that this does not only apply to Natural Attacks. The scripting in Hero Lab is bloody powerful. 
@@ -208,7 +207,23 @@ Getting a bit more technical now but yes yes you can. Take note that this does n
 4. Set the second Field Id: to wShortName and the Value to <your custom Natural Attacks name>. The drop down should remain as Assign. 
 5. Why did you do that twice? Hero Lab has different copies of names to allow it to use them in different views. The wShortName is the name that appears in the Armory Column and the Weapons tab within HLC while the sbName is the one that is used in the StatBlock (Ctrl K > Show statblock summary window).
 
+Having monsters with Variants:
 
+Sometimes you will run into a monster with a "Variant" ability. There are two ways to go about these:
+
+1. You can go to the Var. Racial Trt tab and do a New (Copy) and there should be some examples of Summoner that you can look at. Usually you create the variant and create the Summon Devil special ability and bootstrap it to the Var. Racial Trt. 
+
+2. After you get a base amnizu in, make a copy of it and give it the name "Amnizu (variant)" and create/bootstrap the summon devil to it. 
+
+I usually use #1 if the CR doesn't change for the variant and #2 if the CR does change because changing the CR in the variant racial trait requires extra scripting.
+
+
+
+
+
+
+
+### **Not sorted yet:**
 
 As you get more comfortable with the process you will quickly learn that you may be able to reduce your efforts by searching the Racial Special Abilities list before you make a new one. 
 
