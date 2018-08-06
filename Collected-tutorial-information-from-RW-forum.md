@@ -153,6 +153,7 @@ You will quickly find out that the Reach option within the wOtherRng config will
 4. Back in the monster screen, click the "Innate Spells" Edit button. Again click "Click to add another bootstrap".
 5. Tick the spells the monster knows and click OK. The spells will all have been added to the bootstrap list. Time to configure them. 
 6. Set the Total Charges and Usage Period? and click OK.
+7. In monster profile don't forget to set the "Spellcasting Attribute" to the required attribute. 
 
 Example:
 For At Will spells just change Usage Period? at At Will.
