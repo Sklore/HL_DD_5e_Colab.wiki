@@ -145,6 +145,15 @@ You will quickly find out that the Reach option within the wOtherRng config will
 
 ![](https://imgur.com/Kc67C6m)
 
+# **Natural attacks and Finesse**
+
+While most melee attacks are strength-based there will be some that use dexterity. In that case you need to add a "Tag" to the attack: 
+
+1) Open the natural attacks screen and click "Tags". 
+2) Click "Click to add another tag" to add an extra tag. 
+3) Type "wProperty" for GroupID and "Finesse" for Tag Id.
+4) Click OK and OK. The natural attack now uses dexterity.
+
 # **Innate Spellcasting**
 
 1. Locate your monster in the Hero Lab Editor (Race > Race > Locate monster in list)
@@ -258,18 +267,6 @@ You're looking at two fields - wRangeNorm and wRangeLong for ranged attacks.
 
 When Joshua says to look at special abilities and make copies, he's often referring to the other non-attack things like Pounce, False Appearance or any of the "traits" that can appear either in the Traits area or in the Actions/Reactions/Legendary Actions areas of a statblock that aren't necessarily melee or ranged attacks. If you do a New (Copy) of one of these it becomes a stand-alone copy that you can change whatever you want about it. A lot of things like False Appearance are sometimes hard to give a "generic" version of, so it's just easy and quick to make a copy that has the right wording and attach it.
 
-Good pick up. 
-
-This one is pretty easy and was mentioned by Dungeon above. You need to apply a Tag to the Natural Attack. 
-
-1. Go to the monster in the editor
-2. Click Natural Attacks 
-3. Click the Tags button in the ability you want to use Dex
-4. Add this tag
-
-Quote:
-Group Id: wProperty | Tag Id: Finesse
-5. Click OK and then OK and then Test Now!
 
 ![](https://i.imgur.com/8CIbu3h.png)
 
