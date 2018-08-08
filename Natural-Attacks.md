@@ -34,6 +34,11 @@ wProperty.Spell   <- changes the attack from a weapon to a spell attack
 
 wProperty.Finesse  <- adds the calculation to allow DEX or STR bonuses
 
+DamageOpt.aDEX <- forces attack to choose between STR or DEX, whichever is higher for damage only
+DamageOver.aWIS <- overrides the damage attribute (in this case with WIS)
+MelAttOver.aWIS <- overrrides the attribute that calculates melee attack bonus (WIS here)
+RanAttOver.aWIS <- changes the attribute for ranged attack bonuses
+
 
 
 
