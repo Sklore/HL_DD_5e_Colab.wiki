@@ -4,8 +4,7 @@ Phase: Post-levels
 Priority: 10000
 Script: 
 
-~  If we're disabled, do nothing
- 
+    ~  If we're disabled, do nothing
     doneif (tagis[Helper.Disable] = 1)
 
     if (hero.tagis[ProfTool.gTooThieve] = 0) then
