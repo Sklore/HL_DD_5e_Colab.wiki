@@ -11,8 +11,8 @@ Phase: First
 Priority: 1000
 
 Script:
-      ~if we've been disabled, get out now
 
+      ~if we've been disabled, get out now
       doneif (tagis[Helper.Disable] <> 0)
 
       ~assign our expertise to the hero
