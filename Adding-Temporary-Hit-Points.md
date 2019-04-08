@@ -60,4 +60,9 @@ The following table lists the values used, and where:
 <td>Value.7</td>
 <td>Unearthed Arcana - The Underdark</td>
 </tr>
+<tr>
+<td>Symbiotic Entity</td>
+<td>Value.8</td>
+<td>Guildmaster’s Guide to Ravnica</td>
+</tr>
 </table>
