@@ -145,6 +145,8 @@ You will quickly find out that the Reach option within the wOtherRng config will
 
 ![](https://imgur.com/Kc67C6m)
 
+Also of note is the field wAttRanged, which will add to the attack roll modifier for ranged attacks. The standard wAttack field will not work for ranged weapons attacks.
+
 # **Natural attacks and Finesse**
 
 While most melee attacks are strength-based there will be some that use dexterity. In that case you need to add a "Tag" to the attack: 
