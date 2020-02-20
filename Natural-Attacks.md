@@ -10,6 +10,8 @@
 * wRangeNorm <- numerical value of short range
 * wRangeLong <- numerical value of long range
 * wAttackEff <- Additional text field after the " damage." added to the end of the Hit: string. 
+* wDCntVers <- Number of dice when using a versatile attack with two hands (see Versatile property tag)
+* wDSizVers <- Type of dice when using a versatile attack with two hands (see Versatile property tag)
 
 Example: 
 
@@ -32,6 +34,7 @@ Fireshield. Melee Weapon Attack: +0 to hit,reach 5 ft., one target. Hit: 14 (4d6
 
 * wProperty.Spell   <- changes the attack from a weapon to a spell attack
 * wProperty.Finesse  <- adds the calculation to allow DEX or STR bonuses
+* wProperty.Versatile <- increases damage dice and/or number when used with two hands. See those fields above
 * DamageOpt.aDEX <- forces attack to choose between STR or DEX, whichever is higher for damage only
 * DamageOver.aWIS <- overrides the damage attribute (in this case with WIS)
 * MelAttOver.aWIS <- overrrides the attribute that calculates melee attack bonus (WIS here)
