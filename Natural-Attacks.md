@@ -12,6 +12,7 @@
 * wAttackEff <- Additional text field after the " damage." added to the end of the Hit: string. 
 * wDCntVers <- Number of dice when using a versatile attack with two hands (see Versatile property tag)
 * wDSizVers <- Type of dice when using a versatile attack with two hands (see Versatile property tag)
+* wTarget <- The text for the attack’s target. “One Target” or “Two Tiny Creatures,” etc.
 
 Example: 
 
