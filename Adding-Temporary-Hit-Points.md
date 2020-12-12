@@ -65,4 +65,9 @@ The following table lists the values used, and where:
 <td>Value.8</td>
 <td>Guildmaster’s Guide to Ravnica</td>
 </tr>
+<tr>
+<td>Defensive Field</td>
+<td>Value.9</td>
+<td>Tasha's Cauldron of Everything</td>
+</tr>
 </table>
