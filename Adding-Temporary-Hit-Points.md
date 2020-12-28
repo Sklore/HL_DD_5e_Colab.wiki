@@ -75,7 +75,7 @@ The following table lists the values used, and where:
 <td>Value.10</td>
 <td>Tasha's Cauldron of Everything</td>
 </tr>
-<tr<
+<tr>
 <td>Call the Hunt</td>
 <td>Value.11</td>
 <td>Tasha's Cauldron of Everything</td>
