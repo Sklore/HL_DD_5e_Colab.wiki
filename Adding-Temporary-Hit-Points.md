@@ -85,4 +85,9 @@ The following table lists the values used, and where:
 <td>Value.12</td>
 <td>Xanathar's Guide to Everything</td>
 </tr>
+<tr>
+<td>Tenser's Transformation</td>
+<td>Value.13</td>
+<td>Xanathar's Guide to Everything</td>
+</tr>
 </table>
