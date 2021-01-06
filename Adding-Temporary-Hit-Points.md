@@ -80,4 +80,9 @@ The following table lists the values used, and where:
 <td>Value.11</td>
 <td>Tasha's Cauldron of Everything</td>
 </tr>
+<tr>
+<td>Guardian of Nature: Great Tree</td>
+<td>Value.12</td>
+<td>Xanathar's Guide to Everything</td>
+</tr>
 </table>
