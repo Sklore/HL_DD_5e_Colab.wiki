@@ -90,4 +90,9 @@ The following table lists the values used, and where:
 <td>Value.13</td>
 <td>Xanathar's Guide to Everything</td>
 </tr>
+<tr>
+<td>Enhance Ability: Bear's Endurance</td>
+<td>Value.14</td>
+<td>Player's Handbook</td>
+</tr>
 </table>
