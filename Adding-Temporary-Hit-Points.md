@@ -95,4 +95,9 @@ The following table lists the values used, and where:
 <td>Value.14</td>
 <td>Player's Handbook</td>
 </tr>
+<tr>
+<td>Undead Warlock Form of Dread</td>
+<td>Value.15</td>
+<td>2020 Subclasses</td>
+</tr>
 </table>
