@@ -98,6 +98,6 @@ The following table lists the values used, and where:
 <tr>
 <td>Undead Warlock Form of Dread</td>
 <td>Value.15</td>
-<td>2020 Subclasses</td>
+<td>UA: 2020 Subclasses</td>
 </tr>
 </table>
