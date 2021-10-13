@@ -1,3 +1,5 @@
+**NOTE**: This page is not being kept up to date. Check the [Pending Changes and Prior Patch Notes page](https://github.com/Sklore/HL_DD_5e_Colab/wiki/3.-Pending-Changes-and-Prior-Patch-Notes) to see what's been added.**
+
 **FILES**
 
 File Name | File Status | Released?| Notes
