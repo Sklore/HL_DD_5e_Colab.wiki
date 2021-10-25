@@ -92,3 +92,7 @@ foreach pick in hero from BaseSpell where "thingid.spEldrBlas"
   eachpick.field[sbName].text = "eldritch blast (range 300 ft., +3 bonus to each damage roll)"
 
 nexteach
+
+**Spells that are per long rest & Spell Slots**
+A lot of newer features grant spells to the hero that are #/long rest, but can also be cast with any available spell slots. We have a new procedure to support this. See c5CDGfPsiRch as an example for how to handle this. Bootstrap the spell twice. The first time should be with field TrkMax = # and tags Helper.SpellLike and Usage.LongRest (or whatever usage, like Short Rest, Day, etc. the spell is available). Then on the second bootstrapped version, add 
+tags Helper.Free, Helper.Memorized, Hide.Spell, and Custom.OnlyIfCaster**X**, with X being the level of the spell. On the feature that's granting these spells, add the same numbered Custom.OnlyIfCasterX tag as well. Then in the eval scripts, around timing Final 10000, simply add "call 5CShowSpls". That calls the new Procedure, which will do all the lifting of testing for the apporpriate spell slot levels. Once if finds what level spell slots you have, it will remove the Hide.Spell tag from the 2nd bootstrap, allowing it to show up on the heroes list of spell-slot castable spells. Voila!
