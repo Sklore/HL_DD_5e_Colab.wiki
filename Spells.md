@@ -95,7 +95,7 @@ nexteach
 
 **Spells that are per long rest & Spell Slots**
 
-A lot of newer features grant spells to the hero that are #/long rest, but can also be cast with any available spell slots. We have a new procedure to support this. See c5CDGfPsiRch as an example for how to handle this. 
+A lot of newer features grant spells to the hero that are #/long rest, but can also be cast with any available spell slots. We have a new procedure to support this. See the Custom Ability c5CDGfPsiRch as an example for how to handle this. 
 
 Bootstrap the spell twice. The first time should be with field TrkMax = # and tags Helper.SpellLike and Usage.LongRest (or whatever usage, like Short Rest, Day, etc. the spell is available). Then on the second bootstrapped version, add 
 tags Helper.Free, Helper.Memorized, Hide.Spell, and Custom.OnlyIfCaster**X**, with X being the level of the spell. 
