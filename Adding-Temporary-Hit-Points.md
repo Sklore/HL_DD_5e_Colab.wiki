@@ -100,4 +100,9 @@ The following table lists the values used, and where:
 <td>Value.15</td>
 <td>UA: 2020 Subclasses</td>
 </tr>
+<tr>
+<td>Khrusor, Spear of Heliod</td>
+<td>Value.16</td>
+<td>Mythic Odysseys of Theros</td>
+</tr>
 </table>
