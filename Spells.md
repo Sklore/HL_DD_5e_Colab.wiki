@@ -121,9 +121,9 @@ On the feature that's granting these spells, add the same numbered Custom.OnlyIf
 
 **Spellcasting as an Action**
 
-x5CSpellCast - Standard spellcasting, with At Will, 1/day, etc.
-x5CSplCstMa - Same as above, but will not include the text saying the caster needs no material components.
-x5CSpellPSi - Psionics spellcasting, such as the gem dragons.
+* x5CSpellCast - Standard spellcasting, with At Will, 1/day, etc.
+* x5CSplCstMa - Same as above, but will not include the text saying the caster needs no material components.
+* x5CSpellPSi - Psionics spellcasting, such as the gem dragons.
 
 When programming spellcasting for named NPC's, just add the field "abText" to whichever of these two spellcasting abilities you've chosen, and put the proper name in that field.
 
