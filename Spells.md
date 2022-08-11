@@ -2,6 +2,11 @@ Make the spells tab appear:
 
 - perform hero.assign[Hero.Caster]
 
+
+***
+
+
+
 **Class Tags - Spell List offered**
 
 sClass cHelpXXX <- where XXX is the abbreviation for the class that owns the spell list
@@ -38,6 +43,10 @@ Innate Spellcasting - Self Only
 Fields:
 Field Id: sNameMod
 Value: self only > Assign
+
+
+***
+
 
 **Give a race access to a Spell without scripting**
 
@@ -93,6 +102,10 @@ foreach pick in hero from BaseSpell where "thingid.spEldrBlas"
 
 nexteach
 
+
+***
+
+
 **Spells that are per long rest & Spell Slots**
 
 A lot of newer features grant spells to the hero that are #/long rest, but can also be cast with any available spell slots. We have a new procedure to support this. See the Custom Ability c5CDGfPsiRch as an example for how to handle this. 
@@ -101,3 +114,19 @@ Bootstrap the spell twice. The first time should be with field TrkMax = # and ta
 tags Helper.Free, Helper.Memorized, Hide.Spell, and Custom.OnlyIfCaster**X**, with X being the level of the spell. 
 
 On the feature that's granting these spells, add the same numbered Custom.OnlyIfCasterX tag as well. Then in its eval scripts, around timing Final 10000, simply add "call 5CShowSpls". That calls the new Procedure, which will do all the lifting of testing for the apporpriate spell slot levels. Once if finds what level spell slots you have, it will remove the Hide.Spell tag from the 2nd bootstrap, allowing it to show up on the heroes list of spell-slot castable spells. Voila!
+
+
+***
+
+
+**Spellcasting as an Action**
+
+x5CSpellCast - Standard spellcasting, with At Will, 1/day, etc.
+x5CSplCstMa - Same as above, but will not include the text saying the caster needs no material components.
+x5CSpellPSi - Psionics spellcasting, such as the gem dragons.
+
+When programming spellcasting for named NPC's, just add the field "abText" to whichever of these two spellcasting abilities you've chosen, and put the proper name in that field.
+
+By default, the abilities will read "The (full name of the monster) casts these spells..." When you use the abText field, it'll instead read "(abText) casts these spells..." This will significantly reduce the need to change the header, something that's been a pain point in the past.
+
+Other than these changes, you'll want to pick the casting attribute and add the individual spells on the race, like you would for innate spellcasting. Now it'll all show up on the monster as an action, complete with the spell save DC, spell attack, etc. text if the chosen spells need those.
