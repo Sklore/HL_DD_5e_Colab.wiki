@@ -105,4 +105,9 @@ The following table lists the values used, and where:
 <td>Value.16</td>
 <td>Mythic Odysseys of Theros</td>
 </tr>
+<tr>
+<td>Blessing of the Morninglord</td>
+<td>Value.17</td>
+<td>Icewind Dale: Rime of the Frostmaiden</td>
+</tr>
 </table>
