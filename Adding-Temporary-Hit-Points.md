@@ -15,6 +15,7 @@ Code:<BR>
 
 <i>~do the math here</i><BR>
 <i>var temphp as number</i><BR>
+<i>temphp =</i> **(the amount of temp HP)**<BR>
 
 <i>~Use this to add the result to the pool</i><BR>
 <i>hero.findchild[TempHpPool,"Value.X"].field[thpMinAllw].value = temphp</i><BR>
