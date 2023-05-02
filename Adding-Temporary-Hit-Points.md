@@ -111,4 +111,9 @@ The following table lists the values used, and where:
 <td>Value.17</td>
 <td>Icewind Dale: Rime of the Frostmaiden</td>
 </tr>
+<tr>
+<td>Charm of the Adamant</td>
+<td>Value.18</td>
+<td>Baldur's Gate: Descent into Avernus</td>
+</tr>
 </table>
